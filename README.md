@@ -1,6 +1,11 @@
-# Personal Academic Homepage
+# 黄鹂 (Li Huang) · 个人学术主页
 
-静态零构建的个人学术与开源主页（面向 GitHub Pages：`https://minorfox.github.io`）。
+西南财经大学计算机与人工智能学院副教授、人工智能系主任 **黄鹂（Dr. Li Huang）** 的个人学术与开源主页：
+
+- **中文主页**：https://minorfox.github.io/
+- **English Version**：https://minorfox.github.io/?lang=en
+- **Google Scholar**：https://scholar.google.com/citations?user=vlDKPmIAAAAJ
+- **维护项目**：[艾可瑞亚 Echorial](https://echorial.com) · [语见 Yujian](https://github.com/minorfox/yujian-sign-translation) · [FoxReader](https://github.com/minorfox/FoxReader) · 问思狸狸 · 元来如此
 
 ## 特性
 
