@@ -98,7 +98,7 @@ window.SITE_DATA = {
     {
       date: '2026.12',
       tag: { zh: '工具', en: 'Release' },
-      zh: '发布 <strong><a href="https://github.com/minorfox/FoxReader/releases/tag/v0.5.0" target="_blank" rel="noopener noreferrer">FoxReader v0.5.0</a></strong>：新增内置多源 <strong>LLM 论文伴读与分析</strong>（4 个一键学术分析预设、流式多轮对话、<code>[P.x]</code> 页码联动跳转、本地加密多模型 API / Ollama 与免配置网页 AI 联动），并同步支持 Chrome/Edge 一键导入扩展。',
+      zh: '<strong><a href="https://github.com/minorfox/FoxReader/releases/tag/v0.5.0" target="_blank" rel="noopener noreferrer">FoxReader v0.5.0</a></strong> 更新发布：新增内置多源 <strong>LLM 论文伴读与分析</strong>（4 个一键学术分析预设、流式多轮对话、<code>[P.x]</code> 页码联动跳转、本地加密多模型 API / Ollama 与免配置网页 AI 联动），并同步支持 Chrome/Edge 一键导入扩展。',
       en: 'Released <strong><a href="https://github.com/minorfox/FoxReader/releases/tag/v0.5.0" target="_blank" rel="noopener noreferrer">FoxReader v0.5.0</a></strong>, adding built-in multi-provider <strong>LLM companion reading & analysis</strong> (4 academic presets, streaming Q&A, clickable <code>[P.x]</code> page jumps, locally encrypted API/Ollama keys, and zero-config Web AI) alongside a Chrome/Edge 1-click import extension.',
     },
     {
@@ -106,6 +106,12 @@ window.SITE_DATA = {
       tag: { zh: '论文', en: 'Papers' },
       zh: '合作论文在 <strong>Pattern Recognition</strong>（城市区域风险感知跨视图信息瓶颈，<a href="https://doi.org/10.1016/j.patcog.2026.115423" target="_blank" rel="noopener noreferrer">DOI</a>）在线发表，<strong>ACM TIST</strong>（增量神经算子城市流量推理，<a href="https://doi.org/10.1145/3856800" target="_blank" rel="noopener noreferrer">DOI</a>）正式刊出。',
       en: 'Co-authored papers published online in <strong>Pattern Recognition</strong> (<a href="https://doi.org/10.1016/j.patcog.2026.115423" target="_blank" rel="noopener noreferrer">urban region embedding via risk-aware cross-view IB</a>) and officially issued in <strong>ACM TIST</strong> (<a href="https://doi.org/10.1145/3856800" target="_blank" rel="noopener noreferrer">incremental neural operator for urban flow inference</a>).',
+    },
+    {
+      date: '2026.11',
+      tag: { zh: '工具', en: 'Release' },
+      zh: '首次开源发布纯本地离线桌面论文管理工具 <strong><a href="https://github.com/minorfox/FoxReader" target="_blank" rel="noopener noreferrer">FoxReader</a></strong>（支持双栏学术排版清洗、公式/图表区域截图与 SQLite FTS5 全文检索）。',
+      en: 'First open-source release of <strong><a href="https://github.com/minorfox/FoxReader" target="_blank" rel="noopener noreferrer">FoxReader</a></strong>, a pure-local offline-first desktop PDF paper manager & reader with double-column cleanup, formula snapshots, and SQLite FTS5 search.',
     },
     {
       date: '2026.10',
