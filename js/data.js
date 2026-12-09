@@ -36,6 +36,8 @@ window.SITE_DATA = {
     githubUrl: 'https://github.com/minorfox',
     swufeUrl: 'https://it.swufe.edu.cn/info/1121/18358.htm',
     echorialUrl: 'https://echorial.com',
+    yuanlairuciArticlesUrl: 'https://minorfox.github.io/yuanlairuci/#articles',
+    yuanlairuciVideosUrl: 'https://minorfox.github.io/yuanlairuci/#videos',
     heroSubtitle: {
       zh: 'NLP · RAG · In-Context Learning · AI for Business',
       en: 'NLP · RAG · In-Context Learning · AI for Business',

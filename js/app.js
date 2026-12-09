@@ -24,6 +24,8 @@
     sparkles: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>',
     globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
     pulse: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>',
+    bookOpen: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>',
+    video: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><polygon points="10 8.5 16 12 10 15.5 10 8.5"/></svg>',
   };
 
   const UI = {
@@ -261,6 +263,12 @@
       </a>
       <a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer" title="${esc(U.metaOfficialLink)}" aria-label="SWUFE Official Page">
         <span style="width:22px;height:22px;display:inline-flex">${ICONS.university}</span>
+      </a>
+      <a href="${esc(P.yuanlairuciArticlesUrl)}" title="${lang === 'zh' ? '元来如此 · 公众号图文专栏（问思狸狸）' : 'Yuanlairuci · AI Explainer Articles'}" aria-label="Yuanlairuci Articles">
+        <span style="width:22px;height:22px;display:inline-flex">${ICONS.bookOpen}</span>
+      </a>
+      <a href="${esc(P.yuanlairuciVideosUrl)}" title="${lang === 'zh' ? '元来如此 · 微信视频号（两分钟一个AI概念）' : 'Yuanlairuci · WeChat Video Channel'}" aria-label="Yuanlairuci Video Channel">
+        <span style="width:22px;height:22px;display:inline-flex">${ICONS.video}</span>
       </a>
       <span class="social-divider" aria-hidden="true"></span>
       <button type="button" class="hero-lang-switch" id="hero-lang-toggle" aria-label="Switch language">
@@ -633,7 +641,9 @@
             <a href="${esc(P.scholarUrl)}" target="_blank" rel="noopener noreferrer">Google Scholar</a> ·
             <a href="${esc(P.githubUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a> ·
             <a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer">Echorial</a> ·
-            <a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">SWUFE</a>
+            <a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">SWUFE</a> ·
+            <a href="${esc(P.yuanlairuciArticlesUrl)}">${lang === 'zh' ? '元来如此图文' : 'Yuanlairuci Articles'}</a> ·
+            <a href="${esc(P.yuanlairuciVideosUrl)}">${lang === 'zh' ? '元来如此视频号' : 'Video Channel'}</a>
           </p>
         </div>
       </div>
@@ -651,6 +661,8 @@
       <a href="${esc(P.githubUrl)}" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><span style="width:17px;height:17px;display:inline-flex">${ICONS.github}</span></a>
       <a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer" title="Echorial (echorial.com)" aria-label="Echorial"><span style="width:17px;height:17px;display:inline-flex">${ICONS.pulse}</span></a>
       <a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer" title="SWUFE" aria-label="SWUFE"><span style="width:17px;height:17px;display:inline-flex">${ICONS.university}</span></a>
+      <a href="${esc(P.yuanlairuciArticlesUrl)}" title="${lang === 'zh' ? '元来如此 · 图文专栏' : 'Yuanlairuci Articles'}" aria-label="Yuanlairuci Articles"><span style="width:17px;height:17px;display:inline-flex">${ICONS.bookOpen}</span></a>
+      <a href="${esc(P.yuanlairuciVideosUrl)}" title="${lang === 'zh' ? '元来如此 · 视频号' : 'Yuanlairuci Video Channel'}" aria-label="Yuanlairuci Video Channel"><span style="width:17px;height:17px;display:inline-flex">${ICONS.video}</span></a>
     `;
     document.getElementById('footer-copy').textContent =
       `© ${new Date().getFullYear()} ${P.nameEn} (${P.nameZh}) · ${U.footerUpdate}: ${t(D.meta.lastUpdated)}`;

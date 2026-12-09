@@ -170,9 +170,9 @@ const serviceListHtml = `
 const contactGridHtml = `
       <div class="contact-item"><div><h4>办公地点</h4><p>${esc(t(P.office))}</p></div></div>
       <div class="contact-item"><div><h4>电子邮箱</h4><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p></div></div>
-      <div class="contact-item"><div><h4>学术与开源主页</h4><p><a href="${esc(P.scholarUrl)}" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="${esc(P.githubUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer">Echorial</a> · <a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">SWUFE</a></p></div></div>`;
+      <div class="contact-item"><div><h4>学术与开源主页</h4><p><a href="${esc(P.scholarUrl)}" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="${esc(P.githubUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer">Echorial</a> · <a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">SWUFE</a> · <a href="${esc(P.yuanlairuciArticlesUrl)}">元来如此图文</a> · <a href="${esc(P.yuanlairuciVideosUrl)}">元来如此视频号</a></p></div></div>`;
 
-const v = '20261209';
+const v = '20261209b';
 
 const html = `<!DOCTYPE html>
 <html lang="zh-CN">
