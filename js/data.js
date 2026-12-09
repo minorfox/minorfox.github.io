@@ -36,6 +36,7 @@ window.SITE_DATA = {
     githubUrl: 'https://github.com/minorfox',
     swufeUrl: 'https://it.swufe.edu.cn/info/1121/18358.htm',
     echorialUrl: 'https://echorial.com',
+    ashareUrl: 'https://minorfox.github.io/ashare-board/',
     yuanlairuciArticlesUrl: 'https://minorfox.github.io/yuanlairuci/#articles',
     yuanlairuciVideosUrl: 'https://minorfox.github.io/yuanlairuci/#videos',
     heroSubtitle: {
@@ -81,11 +82,11 @@ window.SITE_DATA = {
     bio: {
       zh: [
         '研究主线聚焦于<strong>生成过程中的上下文效应（Contextual Effects in Generation）</strong>，探索文本前后文、少样本示例、历史交互与结构关系如何影响模型的生成与判断，进而提升大语言模型（RAG、In-Context Learning、Agentic AI）、财经智能决策与时空轨迹学习在信息不足或干扰环境下的稳健性与可信度。',
-        '近五年在 IEEE TKDE、ACM SIGKDD、AAAI、IJCAI、EMNLP、ICDE、ACM SIGSPATIAL、IEEE T-ITS、IEEE TBD、IEEE TCYB、ACM TIST、Neural Networks、Information Fusion 等顶级会议与期刊发表论文 30 余篇，获 KSEM 2023 唯一最佳论文奖与四川省计算机学会科学技术一等奖，授权发明专利 10 余项；同时持续维护 <strong>艾可瑞亚（Echorial）</strong>、<strong>语见手语翻译</strong>等项目，运营公众号与伴学智能体 <strong>问思狸狸</strong>、AI 科普视频号 <strong>元来如此</strong>，并开发了开源文献阅读工具 <strong>FoxReader</strong>。',
+        '近五年在 IEEE TKDE、ACM SIGKDD、AAAI、IJCAI、EMNLP、ICDE、ACM SIGSPATIAL、IEEE T-ITS、IEEE TBD、IEEE TCYB、ACM TIST、Neural Networks、Information Fusion 等顶级会议与期刊发表论文 30 余篇，获 KSEM 2023 唯一最佳论文奖与四川省计算机学会科学技术一等奖，授权发明专利 10 余项；同时持续维护 <strong>艾可瑞亚（Echorial）</strong>、<strong>语见手语翻译</strong>、<strong>A股量化实证观测台</strong>等项目，运营公众号与伴学智能体 <strong>问思狸狸</strong>、AI 科普视频号 <strong>元来如此</strong>，并开发了开源文献阅读工具 <strong>FoxReader</strong>。',
       ],
       en: [
         'Research centers on <strong>Contextual Effects in Generation</strong>—investigating how surrounding text, demonstrations, historical trajectories, and relational graphs shape model outputs, introduce or mitigate bias, and govern decision reliability. This thread spans Natural Language Processing (RAG, In-Context Learning, Agentic AI), AI for Business & Financial Decision-Making, and Spatiotemporal Data Mining.',
-        'Published over 30 peer-reviewed papers in leading venues including IEEE TKDE, ACM SIGKDD, AAAI, IJCAI, EMNLP, ICDE, ACM SIGSPATIAL, IEEE T-ITS, IEEE TBD, IEEE TCYB, ACM TIST, Neural Networks, and Information Fusion, with 10+ invention patents and the Sole Best Paper Award at KSEM 2023. Alongside academic research, maintains projects including <strong>Echorial</strong> and <strong>Yujian</strong>, operates the WeChat account & course-companion agent <strong>Wensi Lili (问思狸狸)</strong> and AI explainer channel <strong>Yuanlairuci (元来如此)</strong>, and builds the open-source paper reader <strong>FoxReader</strong>.',
+        'Published over 30 peer-reviewed papers in leading venues including IEEE TKDE, ACM SIGKDD, AAAI, IJCAI, EMNLP, ICDE, ACM SIGSPATIAL, IEEE T-ITS, IEEE TBD, IEEE TCYB, ACM TIST, Neural Networks, and Information Fusion, with 10+ invention patents and the Sole Best Paper Award at KSEM 2023. Alongside academic research, maintains projects including <strong>Echorial</strong>, <strong>Yujian</strong>, and the <strong>A-Share Market & Quant Observatory</strong>, operates the WeChat account & course-companion agent <strong>Wensi Lili (问思狸狸)</strong> and AI explainer channel <strong>Yuanlairuci (元来如此)</strong>, and builds the open-source paper reader <strong>FoxReader</strong>.',
       ],
     },
     stats: [
@@ -1109,6 +1110,29 @@ window.SITE_DATA = {
       },
       links: [
         { label: { zh: 'GitHub 仓库', en: 'GitHub Repo' }, url: 'https://github.com/minorfox/yujian-sign-translation' },
+      ],
+    },
+    {
+      id: 'ashare-board',
+      category: 'project',
+      name: { zh: 'A股市场情绪与量化实证观测台', en: 'A-Share Market & Quant Observatory' },
+      badge: { zh: 'AI for Business 实证观测 · 静态统计页 · 仅作研究观察', en: 'AI for Business · Static Empirical Board · Research Only' },
+      icon: 'assets/ashare-mark.svg',
+      tagline: {
+        zh: '面向 AI for Business 与股市微观结构研究的公开市场统计观测台',
+        en: 'Static empirical observatory for AI for Business & A-share market microstructure research',
+      },
+      description: {
+        zh: '面向 AI for Business 与中国股市微观结构研究的公开市场统计观测台（覆盖 2024 年至今 700+ 交易日）。严格基于收盘统计、零未来函数构建，提供全市场宽度与情绪周期监测、分板位全样本触板统计，以及统一计入印花税、佣金、滑点与跌停流动性约束的多策略横向盲测与 5 维鲁棒性压测。页面仅托管静态统计结果，不构成任何投资建议。',
+        en: 'A static empirical observatory for AI for Business and Chinese A-share market microstructure research (700+ trading days since 2024). Built strictly on end-of-day data with zero look-ahead bias, tracking market breadth, sentiment cycles, limit-up/failure cohorts, and blind multi-strategy backtests under realistic stamp duty, commissions, slippage, and limit-down liquidity constraints. Static aggregate statistics for research observation only; not investment advice.',
+      },
+      stack: ['AI for Business', 'Market Microstructure', 'Zero Look-Ahead', '5D Stress Tests', 'Static Plotly Board'],
+      highlights: {
+        zh: ['严格收盘统计、零未来函数，追踪 4,600+ 活跃股市场宽度与情绪周期', '计入印花税、佣金、千二滑点与一字跌停卖不出的 3 年全市场横向盲测', '提供分年度回撤、剔除 Top-N 极值与滑点敏感度 5 维鲁棒性压测'],
+        en: ['Zero look-ahead EOD stats across 4,600+ active A-share stocks', '3-year blind backtests with stamp duty, fees, slippage & limit-down constraints', '5D robustness stress tests: yearly drawdown, Top-N removal & slippage sensitivity'],
+      },
+      links: [
+        { label: { zh: '在线观测台', en: 'Live Observatory' }, url: 'https://minorfox.github.io/ashare-board/' },
       ],
     },
     {

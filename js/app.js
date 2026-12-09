@@ -298,7 +298,7 @@
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaGitHub)}:</span><span class="meta-val"><a href="${esc(P.githubUrl)}" target="_blank" rel="noopener noreferrer">@minorfox</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaCity)}:</span><span class="meta-val">${esc(t(P.city))}</span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaOfficial)}:</span><span class="meta-val"><a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">${esc(U.metaOfficialLink)}</a></span></div>
-      <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaPlatform)}:</span><span class="meta-val"><a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer">${lang === 'zh' ? '艾可瑞亚 Echorial' : 'Echorial'}</a> · <a href="https://github.com/minorfox/yujian-sign-translation" target="_blank" rel="noopener noreferrer">${lang === 'zh' ? '语见' : 'Yujian'}</a></span></div>
+      <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaPlatform)}:</span><span class="meta-val"><a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer">${lang === 'zh' ? '艾可瑞亚 Echorial' : 'Echorial'}</a> · <a href="https://github.com/minorfox/yujian-sign-translation" target="_blank" rel="noopener noreferrer">${lang === 'zh' ? '语见' : 'Yujian'}</a> · <a href="${esc(P.ashareUrl)}" target="_blank" rel="noopener noreferrer">${lang === 'zh' ? 'A股量化观测台' : 'A-Share Observatory'}</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaOpenSource)}:</span><span class="meta-val"><a href="https://github.com/minorfox/FoxReader" target="_blank" rel="noopener noreferrer">FoxReader</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaWechat)}:</span><span class="meta-val"><a href="#project-wensi-lili">${lang === 'zh' ? '问思狸狸 · swufe问思' : 'Wensi Lili (问思狸狸)'}</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaVideo)}:</span><span class="meta-val"><a href="#project-yuanlairuci">${lang === 'zh' ? '元来如此（两分钟一个AI概念）' : 'Yuanlairuci (元来如此)'}</a></span></div>
@@ -443,12 +443,12 @@
   }
 
   // 6. Projects, Outreach & Open-Source Tools (#projects)
-  function renderProjectCard(p, wide) {
+  function renderProjectCard(p, wide, spanFull) {
     const highlights = t(p.highlights) || [];
     const headerHtml = `
       <div class="project-head">
         ${p.icon ? `<img class="project-icon-sm" src="${esc(p.icon)}" alt="" />` : ''}
-        <h4 class="project-name">${esc(p.name)}</h4>
+        <h4 class="project-name">${esc(t(p.name))}</h4>
       </div>
       <span class="project-meta">${esc(t(p.badge))}</span>
     `;
@@ -465,7 +465,7 @@
 
     if (wide) {
       return `
-        <article class="project-item project-item-wide" id="project-${esc(p.id)}">
+        <article class="project-item project-item-wide${spanFull ? ' project-item-span' : ''}" id="project-${esc(p.id)}">
           <div class="project-wide-main">
             ${headerHtml}
             <p class="project-desc">${esc(t(p.description))}</p>
@@ -507,7 +507,10 @@
         <div class="project-group">
           <h3 class="project-group-title">${esc(title)}</h3>
           <div class="${isSingle ? 'projects-grid projects-grid-single' : 'projects-grid'}">
-            ${items.map(p => renderProjectCard(p, isSingle)).join('')}
+            ${items.map((p, idx) => {
+              const isWide = isSingle || (items.length % 2 === 1 && idx === items.length - 1);
+              return renderProjectCard(p, isWide, !isSingle && isWide);
+            }).join('')}
           </div>
         </div>
       `;

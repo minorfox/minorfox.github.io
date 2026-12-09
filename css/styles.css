@@ -959,6 +959,10 @@ button {
   align-items: start;
 }
 
+.project-item-span {
+  grid-column: 1 / -1;
+}
+
 .project-wide-highlights {
   margin: 4px 0 0;
   padding: 14px 18px;
