@@ -274,18 +274,11 @@
           <span style="width:14px;height:14px;display:inline-flex">${ICONS.video}</span>
           <span>${lang === 'zh' ? '元来如此视频号' : 'Video Channel'}</span>
         </a>
-        <button type="button" class="hero-lang-switch" id="hero-lang-toggle" aria-label="Switch language">
-          <span style="width:14px;height:14px;display:inline-flex">${ICONS.globe}</span>
-          <span>${esc(U.switchLangBtn)}</span>
-        </button>
       </span>
     `;
 
     document.getElementById('hero-copy-email').addEventListener('click', () => {
       copyText(P.email, U.emailCopied);
-    });
-    document.getElementById('hero-lang-toggle').addEventListener('click', () => {
-      switchLanguage(lang === 'zh' ? 'en' : 'zh');
     });
 
     document.getElementById('typed-text').textContent = t(P.heroSubtitle);

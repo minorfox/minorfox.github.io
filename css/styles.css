@@ -421,7 +421,6 @@ button {
   gap: 10px;
 }
 
-.hero-lang-switch,
 .social-links a.hero-pill-btn {
   display: inline-flex;
   align-items: center;
@@ -438,7 +437,6 @@ button {
   transition: all 0.2s ease;
 }
 
-.hero-lang-switch:hover,
 .social-links a.hero-pill-btn:hover {
   background: var(--accent);
   border-color: var(--accent);
@@ -1512,6 +1510,10 @@ button {
   .home {
     min-height: 260px;
     padding: 68px 0 54px;
+  }
+
+  .social-divider {
+    display: none;
   }
 
   .section {
