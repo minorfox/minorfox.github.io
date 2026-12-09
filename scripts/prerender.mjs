@@ -45,7 +45,7 @@ const jsonLd = {
       '@id': 'https://minorfox.github.io/#profilepage',
       url: 'https://minorfox.github.io/',
       name: '黄鹂 (Li Huang) · 西南财经大学副教授',
-      dateModified: '2026-12-05',
+      dateModified: '2026-12-09',
       isPartOf: { '@id': 'https://minorfox.github.io/#website' },
       mainEntity: { '@id': 'https://minorfox.github.io/#person' },
     },
@@ -172,7 +172,7 @@ const contactGridHtml = `
       <div class="contact-item"><div><h4>电子邮箱</h4><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p></div></div>
       <div class="contact-item"><div><h4>学术与开源主页</h4><p><a href="${esc(P.scholarUrl)}" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="${esc(P.githubUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer">Echorial</a> · <a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">SWUFE</a></p></div></div>`;
 
-const v = '20261205b';
+const v = '20261209';
 
 const html = `<!DOCTYPE html>
 <html lang="zh-CN">
@@ -407,3 +407,227 @@ ${JSON.stringify(jsonLd, null, 2)}
 
 fs.writeFileSync(path.join(root, 'index.html'), html, 'utf8');
 console.log('PRERENDER_OK', 'bytes=' + Buffer.byteLength(html, 'utf8'), 'selectedPubs=' + selectedPubs.length);
+
+// Also pre-render standalone /yuanlairuci/ column page from yuanlairuci/catalog.json
+const columnDir = path.join(root, 'yuanlairuci');
+const catalogPath = path.join(columnDir, 'catalog.json');
+if (fs.existsSync(catalogPath)) {
+  const C = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+  const articles = C.articles || [];
+  const videos = C.videos || [];
+  const upcoming = C.upcomingTopics || [];
+  const ch = C.channels || {};
+
+  const colJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': 'https://minorfox.github.io/yuanlairuci/#collection',
+    url: 'https://minorfox.github.io/yuanlairuci/',
+    name: C.title,
+    description: C.subtitle,
+    inLanguage: 'zh-CN',
+    dateModified: C.updatedAt || '2026-12-09',
+    author: {
+      '@type': 'Person',
+      name: '黄鹂',
+      alternateName: 'Li Huang',
+      url: 'https://minorfox.github.io/',
+    },
+    isPartOf: {
+      '@type': 'WebSite',
+      url: 'https://minorfox.github.io/',
+      name: '黄鹂 (Li Huang) · 个人学术主页',
+    },
+  };
+
+  const articleItemsHtml = articles.map((a, idx) => {
+    const no = a.no || String(idx + 1).padStart(2, '0');
+    const latestTag = a.isLatest ? '<span class="tag-latest">最新</span>' : '';
+    return `
+          <a class="article-card" href="${esc(a.url)}" rel="noopener">
+            <span class="article-no">${esc(no)}</span>
+            <div class="article-main">
+              <div class="article-title-row">
+                <span class="article-title">${esc(a.title)}</span>
+                ${latestTag}
+              </div>
+              <div class="article-meta">
+                <span>${esc(a.date)}</span>
+                <span>微信公众号「${esc(ch.wechatAccount)}」· 点击直达</span>
+              </div>
+            </div>
+            <span class="article-arrow" aria-hidden="true">→</span>
+          </a>`;
+  }).join('');
+
+  const upcomingHtml = upcoming.map(topic => `<span class="upcoming-tag">${esc(topic)}</span>`).join('');
+
+  const videoItemsHtml = videos.map(vid => {
+    const latestTag = vid.isLatest ? '<span class="tag-latest">最新</span>' : '';
+    const companion = vid.articleUrl
+      ? `<a class="video-article-link" href="${esc(vid.articleUrl)}" rel="noopener">[读配套图文]</a>`
+      : '';
+    return `
+          <article class="video-item">
+            <span class="video-code">${esc(vid.code)}</span>
+            <div class="video-body">
+              <h3 class="video-title">${esc(vid.title)}</h3>
+              <div class="video-meta">
+                <span>${esc(vid.date)}</span>
+                ${latestTag}
+                ${companion}
+              </div>
+            </div>
+          </article>`;
+  }).join('');
+
+  const columnHtml = `<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>${esc(C.title)} · 西南财经大学 CST122</title>
+  <meta name="description" content="${esc(C.subtitle)}" />
+  <meta name="keywords" content="元来如此, 问思狸狸, swufe问思, CST122, 人工智能与现代科技, 西南财经大学, 黄鹂, AI科普, 大模型与智能体" />
+  <meta name="author" content="黄鹂 (Li Huang)" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://minorfox.github.io/yuanlairuci/" />
+  <meta property="og:title" content="${esc(C.title)}" />
+  <meta property="og:description" content="${esc(C.subtitle)}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://minorfox.github.io/yuanlairuci/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:image" content="https://minorfox.github.io/assets/wensi-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="../assets/yuanlairuci-mark.svg" />
+  <script type="application/ld+json">
+${JSON.stringify(colJsonLd, null, 2)}
+  </script>
+  <link rel="stylesheet" href="./styles.css?v=${v}" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand-link" href="#top">
+        <img src="../assets/yuanlairuci-mark.svg" alt="元来如此图标" width="26" height="26" />
+        <span>元来如此</span>
+        <span class="brand-tag">CST122</span>
+      </a>
+      <a class="back-home-link" href="${esc(C.homepageUrl)}">← 返回黄鹂个人主页</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. 首屏栏目定位与双渠道入口 -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-eyebrow">
+          <span class="pill-lime">元来如此</span>
+          <span class="pill-course">${esc(C.course)}</span>
+        </div>
+        <h1 class="hero-title">${esc(C.title)}</h1>
+        <p class="hero-subtitle">${esc(C.subtitle)}</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="${esc(ch.wechatAlbumUrl)}" rel="noopener">打开公众号图文合集 →</a>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-copy="${esc(ch.videoChannelName)}"
+            data-toast="已复制视频号名：${esc(ch.videoChannelName)}（打开微信「视频号」搜索即可观看）"
+          >复制视频号：${esc(ch.videoChannelName)}</button>
+        </div>
+
+        <div class="agent-card">
+          <img class="agent-icon" src="../assets/wensi-icon.png" alt="问思狸狸" width="34" height="34" />
+          <div class="agent-body">
+            <div class="agent-head">
+              <h2 class="agent-title">课程伴学智能体 · ${esc(ch.agentName)}</h2>
+              <span class="agent-scope-badge">仅限 CST122 课程使用</span>
+            </div>
+            <p class="agent-desc">${esc(ch.agentScope)}。${esc(ch.agentGuide)}</p>
+            <button
+              type="button"
+              class="inline-action"
+              data-copy="${esc(ch.wechatAccount)}"
+              data-toast="已复制公众号名：${esc(ch.wechatAccount)}（微信搜一搜关注后即可在对话框交流）"
+            >[复制公众号名：${esc(ch.wechatAccount)}]</button>
+          </div>
+        </div>
+
+        <nav class="jump-strip" aria-label="栏目目录跳转">
+          <a class="jump-pill" href="#articles">公众号图文目录 <span class="jump-count" id="jump-article-count">${articles.length}</span></a>
+          <a class="jump-pill" href="#videos">视频号合集 <span class="jump-count" id="jump-video-count">${videos.length}</span></a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 2. 公众号已发布图文目录 -->
+    <section id="articles" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-title-group">
+            <h2 class="section-title">公众号深度图文目录</h2>
+            <span class="section-badge" id="article-count">共 ${articles.length} 篇</span>
+          </div>
+          <a class="inline-action" href="${esc(ch.wechatAlbumUrl)}" rel="noopener">查看完整微信合集 →</a>
+        </div>
+        <p class="section-sub">按推荐阅读顺序排列；在微信内点击任意卡片可直接打开对应原文（附动态图解与「问思一下」交互思考卡）。</p>
+
+        <div class="article-list" id="article-list">${articleItemsHtml}
+        </div>
+
+        <div class="upcoming-box">
+          <span class="upcoming-label">后续连载预告：</span>
+          <span class="upcoming-tags" id="upcoming-tags">${upcomingHtml}</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 视频号「大模型与智能体」合集目录 -->
+    <section id="videos" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-title-group">
+            <h2 class="section-title">视频号「${esc(ch.videoCollectionName)}」合集</h2>
+            <span class="section-badge" id="video-count">已发 ${videos.length} 集</span>
+          </div>
+          <button
+            type="button"
+            class="inline-action"
+            data-copy="${esc(ch.videoChannelName)}"
+            data-toast="已复制视频号名：${esc(ch.videoChannelName)}（微信视频号搜索）"
+          >[复制视频号名]</button>
+        </div>
+
+        <div class="video-guide">
+          <span>在微信「视频号」搜索 <strong>${esc(ch.videoChannelName)}</strong>，进入合集 <strong>「${esc(ch.videoCollectionName)}」</strong> 即可按集观看（每集约 2–3 分钟）。</span>
+        </div>
+
+        <div class="video-grid" id="video-grid">${videoItemsHtml}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer-course">${esc(C.course)} · 负责人：${esc(C.author.name)}（<a href="mailto:${esc(C.author.email)}">${esc(C.author.email)}</a>）</p>
+      <p class="footer-motto">${esc(t(P.motto))}</p>
+      <div class="footer-actions">
+        <a class="back-home-link" href="${esc(C.homepageUrl)}">← 返回黄鹂个人学术主页（minorfox.github.io）</a>
+        <a class="back-home-link" href="${esc(ch.wechatAlbumUrl)}" rel="noopener">公众号《元来如此》合集</a>
+      </div>
+      <div class="footer-meta" id="updated-at">台账更新：${esc(C.updatedAt)}</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js?v=${v}"></script>
+</body>
+</html>
+`;
+
+  fs.writeFileSync(path.join(columnDir, 'index.html'), columnHtml, 'utf8');
+  console.log('COLUMN_PRERENDER_OK', 'bytes=' + Buffer.byteLength(columnHtml, 'utf8'), 'articles=' + articles.length, 'videos=' + videos.length);
+}

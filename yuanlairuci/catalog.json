@@ -1,0 +1,127 @@
+{
+  "updatedAt": "2026-12-09",
+  "title": "元来如此｜AI 概念阅读与两分钟科普",
+  "course": "西南财经大学《人工智能与现代科技》（CST122）",
+  "subtitle": "服务西南财经大学《人工智能与现代科技》（CST122）课程，从生活、校园与财经场景切入，打破直觉误区、讲透 AI 核心机制。",
+  "homepageUrl": "https://minorfox.github.io/",
+  "author": {
+    "name": "黄鹂",
+    "title": "西南财经大学计算机与人工智能学院副教授",
+    "email": "lihuang@swufe.edu.cn"
+  },
+  "channels": {
+    "wechatAccount": "问思狸狸",
+    "wechatAlbumUrl": "https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU2OTc4NzQ5Ng==&action=getalbum&album_id=4754873356380274691#wechat_redirect",
+    "videoChannelName": "元来如此-两分钟一个AI概念",
+    "videoCollectionName": "大模型与智能体",
+    "agentName": "swufe问思",
+    "agentScope": "仅限西南财经大学《人工智能与现代科技》（CST122）课程学习使用",
+    "agentGuide": "关注微信公众号「问思狸狸」后，在对话框直接发送课程概念疑问或实验报错图片即可互动；如需清除上下文记忆、从头再聊，请单独发送“重新开始”。"
+  },
+  "articles": [
+    {
+      "no": "01",
+      "date": "2026-10-28",
+      "title": "AI、大模型和智能体，到底是什么关系？",
+      "url": "https://mp.weixin.qq.com/s/5X6AzB9aRt7AA8mm83DWfg"
+    },
+    {
+      "no": "02",
+      "date": "2026-10-30",
+      "title": "什么是词元？词元就是单词吗？",
+      "url": "https://mp.weixin.qq.com/s/fHb6y3_3WZQcj8xpa_Zdtw"
+    },
+    {
+      "no": "03",
+      "date": "2026-10-31",
+      "title": "什么是词向量？词元编号和向量有什么不同？",
+      "url": "https://mp.weixin.qq.com/s/ivboEORLw_GX4Ai5IVm7lg"
+    },
+    {
+      "no": "04",
+      "date": "2026-11-02",
+      "title": "什么是语言模型？AI是怎样学会“说话”的？",
+      "url": "https://mp.weixin.qq.com/s/YaTxpvp9oricCcKZxYn9xg"
+    },
+    {
+      "no": "05",
+      "date": "2026-12-09",
+      "title": "AI的一整段回答，是怎样一步步“接”出来的？",
+      "url": "https://mp.weixin.qq.com/s/luciugA2b9fvEzzVbkLNHA",
+      "isLatest": true
+    }
+  ],
+  "upcomingTopics": [
+    "聊天记录、上下文与记忆",
+    "算法、模型与训练",
+    "什么是大模型",
+    "查资料与改参数"
+  ],
+  "videos": [
+    {
+      "code": "E01",
+      "date": "2026-09-13",
+      "title": "什么是词元？词元就是词吗？",
+      "articleUrl": "https://mp.weixin.qq.com/s/fHb6y3_3WZQcj8xpa_Zdtw"
+    },
+    {
+      "code": "E02",
+      "date": "2026-09-16",
+      "title": "什么是词向量？它是AI的文字吗？",
+      "articleUrl": "https://mp.weixin.qq.com/s/ivboEORLw_GX4Ai5IVm7lg"
+    },
+    {
+      "code": "E03",
+      "date": "2026-09-25",
+      "title": "大语言模型是怎么进行生成的？",
+      "articleUrl": "https://mp.weixin.qq.com/s/luciugA2b9fvEzzVbkLNHA"
+    },
+    {
+      "code": "E04",
+      "date": "2026-09-25",
+      "title": "什么是上下文窗口？它是AI的“脑容量”吗？"
+    },
+    {
+      "code": "E05",
+      "date": "2026-09-26",
+      "title": "上传资料和模型训练有什么区别？上传一份资料算训练模型吗？"
+    },
+    {
+      "code": "E06",
+      "date": "2026-09-30",
+      "title": "什么是提示词？怎么把想让AI做的任务说明白？"
+    },
+    {
+      "code": "E07",
+      "date": "2026-10-01",
+      "title": "什么是少样本示例与上下文学习？"
+    },
+    {
+      "code": "E08",
+      "date": "2026-10-07",
+      "title": "什么是大模型幻觉？"
+    },
+    {
+      "code": "E09",
+      "date": "2026-10-11",
+      "title": "什么是检索增强生成？"
+    },
+    {
+      "code": "E10",
+      "date": "2026-10-31",
+      "title": "引用和证据有什么区别？AI都给出引用文献了，还能出错吗？"
+    },
+    {
+      "code": "E11",
+      "date": "2026-11-29",
+      "title": "大模型和智能体有什么区别？Agent是更厉害的大模型吗？",
+      "articleUrl": "https://mp.weixin.qq.com/s/5X6AzB9aRt7AA8mm83DWfg"
+    },
+    {
+      "code": "E12",
+      "date": "2026-12-06",
+      "title": "什么是智能体的权限边界？AI会干活了，人就能休息了吗？",
+      "isLatest": true
+    }
+  ]
+}
