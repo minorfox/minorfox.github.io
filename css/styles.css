@@ -414,7 +414,15 @@ button {
   background: rgba(69, 80, 91, 0.24);
 }
 
-.hero-lang-switch {
+.hero-pill-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero-lang-switch,
+.social-links a.hero-pill-btn {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -426,13 +434,16 @@ button {
   font-family: var(--font-nav);
   font-size: 13px;
   font-weight: 600;
+  line-height: 1.4;
   transition: all 0.2s ease;
 }
 
-.hero-lang-switch:hover {
+.hero-lang-switch:hover,
+.social-links a.hero-pill-btn:hover {
   background: var(--accent);
   border-color: var(--accent);
   color: #ffffff;
+  transform: translateY(-1px);
 }
 
 /* ==========================================================================

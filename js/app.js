@@ -264,17 +264,21 @@
       <a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer" title="${esc(U.metaOfficialLink)}" aria-label="SWUFE Official Page">
         <span style="width:22px;height:22px;display:inline-flex">${ICONS.university}</span>
       </a>
-      <a href="${esc(P.yuanlairuciArticlesUrl)}" title="${lang === 'zh' ? '元来如此 · 公众号图文专栏（问思狸狸）' : 'Yuanlairuci · AI Explainer Articles'}" aria-label="Yuanlairuci Articles">
-        <span style="width:22px;height:22px;display:inline-flex">${ICONS.bookOpen}</span>
-      </a>
-      <a href="${esc(P.yuanlairuciVideosUrl)}" title="${lang === 'zh' ? '元来如此 · 微信视频号（两分钟一个AI概念）' : 'Yuanlairuci · WeChat Video Channel'}" aria-label="Yuanlairuci Video Channel">
-        <span style="width:22px;height:22px;display:inline-flex">${ICONS.video}</span>
-      </a>
       <span class="social-divider" aria-hidden="true"></span>
-      <button type="button" class="hero-lang-switch" id="hero-lang-toggle" aria-label="Switch language">
-        <span style="width:14px;height:14px;display:inline-flex">${ICONS.globe}</span>
-        <span>${esc(U.switchLangBtn)}</span>
-      </button>
+      <span class="hero-pill-group">
+        <a href="${esc(P.yuanlairuciArticlesUrl)}" class="hero-pill-btn" title="${lang === 'zh' ? '元来如此 · 公众号图文专栏（问思狸狸）' : 'Yuanlairuci · AI Explainer Articles'}">
+          <span style="width:14px;height:14px;display:inline-flex">${ICONS.bookOpen}</span>
+          <span>${lang === 'zh' ? '元来如此图文' : 'Yuanlairuci Articles'}</span>
+        </a>
+        <a href="${esc(P.yuanlairuciVideosUrl)}" class="hero-pill-btn" title="${lang === 'zh' ? '元来如此 · 微信视频号（两分钟一个AI概念）' : 'Yuanlairuci · WeChat Video Channel'}">
+          <span style="width:14px;height:14px;display:inline-flex">${ICONS.video}</span>
+          <span>${lang === 'zh' ? '元来如此视频号' : 'Video Channel'}</span>
+        </a>
+        <button type="button" class="hero-lang-switch" id="hero-lang-toggle" aria-label="Switch language">
+          <span style="width:14px;height:14px;display:inline-flex">${ICONS.globe}</span>
+          <span>${esc(U.switchLangBtn)}</span>
+        </button>
+      </span>
     `;
 
     document.getElementById('hero-copy-email').addEventListener('click', () => {
