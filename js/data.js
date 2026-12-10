@@ -166,10 +166,10 @@ window.SITE_DATA = {
       en: 'Published at <strong>ACM SIGKDD 2025</strong>, <strong>AAAI 2025</strong> (×2), <strong>ACM SIGSPATIAL 2025</strong>, <strong>IEEE TKDE</strong>, <strong>ICDE 2025</strong>, <strong>IEEE TBD</strong>, <strong>KBS</strong>, and <strong>Neural Networks</strong>; honored as 2025 SWUFE Top-10 Female Faculty.',
     },
     {
-      date: '2024.12',
-      tag: { zh: '任职', en: 'Career' },
-      zh: '晋升西南财经大学<strong>副教授</strong>；同年指导大三本科生以第一作者在 <strong>EMNLP 2024 Main</strong> 发表事件因果识别论文，入选四川省高等教育学会计算机基础教育研究会第八届理事会理事。',
-      en: 'Promoted to <strong>Associate Professor</strong> at SWUFE; mentored an undergraduate junior to a first-author <strong>EMNLP 2024 Main</strong> paper; appointed Council Member of the 8th Sichuan Higher Education Society Computer Basic Education Research Committee.',
+      date: '2024',
+      tag: { zh: '成果', en: 'Milestone' },
+      zh: '指导大三本科生以第一作者在 <strong>EMNLP 2024 Main</strong> 发表事件因果识别论文，入选四川省高等教育学会计算机基础教育研究会第八届理事会理事。',
+      en: 'Mentored an undergraduate junior to a first-author <strong>EMNLP 2024 Main</strong> paper on event causality identification; appointed Council Member of the 8th Sichuan Higher Education Society Computer Basic Education Research Committee.',
     },
     {
       date: '2023.08',
