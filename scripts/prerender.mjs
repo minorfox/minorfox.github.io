@@ -103,7 +103,7 @@ const aboutMetaHtml = `
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">邮箱:</span><span class="meta-val"><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">GitHub:</span><span class="meta-val"><a href="${esc(P.githubUrl)}" target="_blank" rel="noopener noreferrer">@minorfox</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">城市:</span><span class="meta-val">${esc(t(P.city))}</span></div>
-      <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">西财主页:</span><span class="meta-val"><a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">计算机与人工智能学院</a></span></div>
+      <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">西财主页:</span><span class="meta-val"><a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">计算机与人工智能学院</a> · <a href="${esc(P.swufeProfileUrl)}" target="_blank" rel="noopener noreferrer">学院人物专访</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">维护项目:</span><span class="meta-val"><a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer">Echorial</a> · <a href="https://github.com/minorfox/yujian-sign-translation" target="_blank" rel="noopener noreferrer">语见</a> · <a href="${esc(P.ashareUrl)}" target="_blank" rel="noopener noreferrer">A股量化观测台</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">开源工具:</span><span class="meta-val"><a href="https://github.com/minorfox/FoxReader" target="_blank" rel="noopener noreferrer">FoxReader</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">公众号 / Agent:</span><span class="meta-val"><a href="#project-wensi-lili">问思狸狸 · swufe问思</a></span></div>
@@ -111,7 +111,7 @@ const aboutMetaHtml = `
 
 const aboutBioHtml = P.bio.zh.map(p => `<p>${p}</p>`).join('\n            ');
 
-const newsHtml = D.news.slice(0, 9).map(n => `
+const newsHtml = D.news.slice(0, 10).map(n => `
         <div class="news-item">
           <span class="news-date">${esc(n.date)}</span>
           <span class="news-icon" aria-hidden="true"></span>
@@ -175,7 +175,7 @@ const contactGridHtml = `
       <div class="contact-item"><div><h4>电子邮箱</h4><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p></div></div>
       <div class="contact-item"><div><h4>学术与开源主页</h4><p><a href="${esc(P.scholarUrl)}" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="${esc(P.githubUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer">Echorial</a> · <a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">SWUFE</a> · <a href="${esc(P.yuanlairuciArticlesUrl)}">元来如此图文</a> · <a href="${esc(P.yuanlairuciVideosUrl)}">元来如此视频号</a></p></div></div>`;
 
-const v = '20261210';
+const v = '20261210b';
 
 const html = `<!DOCTYPE html>
 <html lang="zh-CN">

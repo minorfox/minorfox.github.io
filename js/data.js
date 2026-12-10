@@ -35,6 +35,7 @@ window.SITE_DATA = {
     scholarUrl: 'https://scholar.google.com/citations?user=vlDKPmIAAAAJ',
     githubUrl: 'https://github.com/minorfox',
     swufeUrl: 'https://it.swufe.edu.cn/info/1121/18358.htm',
+    swufeProfileUrl: 'https://mp.weixin.qq.com/s/3JHjzXRKqr0xxsIwHeB-fg',
     echorialUrl: 'https://echorial.com',
     ashareUrl: 'https://minorfox.github.io/ashare-board/',
     yuanlairuciArticlesUrl: 'https://minorfox.github.io/yuanlairuci/#articles',
@@ -115,6 +116,12 @@ window.SITE_DATA = {
       tag: { zh: '工具', en: 'Release' },
       zh: '首次开源发布纯本地离线桌面论文管理工具 <strong><a href="https://github.com/minorfox/FoxReader" target="_blank" rel="noopener noreferrer">FoxReader</a></strong>（支持双栏学术排版清洗、公式/图表区域截图与 SQLite FTS5 全文检索）。',
       en: 'First open-source release of <strong><a href="https://github.com/minorfox/FoxReader" target="_blank" rel="noopener noreferrer">FoxReader</a></strong>, a pure-local offline-first desktop PDF paper manager & reader with double-column cleanup, formula snapshots, and SQLite FTS5 search.',
+    },
+    {
+      date: '2026.10',
+      tag: { zh: '专访', en: 'Feature' },
+      zh: '学院官方公众号「西南财大计算机与人工智能学院」发布人物专访 <strong><a href="https://mp.weixin.qq.com/s/3JHjzXRKqr0xxsIwHeB-fg" target="_blank" rel="noopener noreferrer">《她希望AI带着温度，抵达每一个人——记黄鹂老师》</a></strong>，专题介绍“生成过程中的上下文效应”研究主线、《人工智能与现代科技》智慧课程建设及“语见”手语翻译实践。',
+      en: 'Featured in an official faculty profile by the School of Computing and Artificial Intelligence, SWUFE: <strong><a href="https://mp.weixin.qq.com/s/3JHjzXRKqr0xxsIwHeB-fg" target="_blank" rel="noopener noreferrer">"Bringing Warmth to AI for Everyone"</a></strong> (in Chinese), highlighting research on contextual effects in generation, the CST122 AI smart curriculum, and the Yujian sign language project.',
     },
     {
       date: '2026.10',

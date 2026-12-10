@@ -40,6 +40,7 @@
       metaGitHub: 'GitHub',
       metaOfficial: '西财主页',
       metaOfficialLink: '计算机与人工智能学院',
+      metaOfficialProfile: '学院人物专访',
       metaPlatform: '维护项目',
       metaOpenSource: '开源工具',
       metaWechat: '公众号 / Agent',
@@ -103,6 +104,7 @@
       metaGitHub: 'GitHub',
       metaOfficial: 'SWUFE',
       metaOfficialLink: 'Official Faculty Page',
+      metaOfficialProfile: 'Faculty Profile',
       metaPlatform: 'Projects',
       metaOpenSource: 'Open-Source Tool',
       metaWechat: 'WeChat / Agent',
@@ -297,7 +299,7 @@
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaEmail)}:</span><span class="meta-val"><button type="button" class="inline-copy" id="about-copy-email">${esc(P.email)}</button></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaGitHub)}:</span><span class="meta-val"><a href="${esc(P.githubUrl)}" target="_blank" rel="noopener noreferrer">@minorfox</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaCity)}:</span><span class="meta-val">${esc(t(P.city))}</span></div>
-      <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaOfficial)}:</span><span class="meta-val"><a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">${esc(U.metaOfficialLink)}</a></span></div>
+      <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaOfficial)}:</span><span class="meta-val"><a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">${esc(U.metaOfficialLink)}</a> · <a href="${esc(P.swufeProfileUrl)}" target="_blank" rel="noopener noreferrer">${esc(U.metaOfficialProfile)}</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaPlatform)}:</span><span class="meta-val"><a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer">Echorial</a> · <a href="https://github.com/minorfox/yujian-sign-translation" target="_blank" rel="noopener noreferrer">${lang === 'zh' ? '语见' : 'Yujian'}</a> · <a href="${esc(P.ashareUrl)}" target="_blank" rel="noopener noreferrer">${lang === 'zh' ? 'A股量化观测台' : 'A-Share Observatory'}</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaOpenSource)}:</span><span class="meta-val"><a href="https://github.com/minorfox/FoxReader" target="_blank" rel="noopener noreferrer">FoxReader</a></span></div>
       <div class="meta-item"><span class="meta-chevron">›</span><span class="meta-label">${esc(U.metaWechat)}:</span><span class="meta-val"><a href="#project-wensi-lili">${lang === 'zh' ? '问思狸狸 · swufe问思' : 'Wensi Lili (问思狸狸)'}</a></span></div>
@@ -330,7 +332,7 @@
     const U = UI[lang];
     document.getElementById('news-heading').textContent = U.newsHeading;
 
-    const visibleCount = newsExpanded ? D.news.length : Math.min(9, D.news.length);
+    const visibleCount = newsExpanded ? D.news.length : Math.min(10, D.news.length);
     const items = D.news.slice(0, visibleCount);
 
     document.getElementById('news-list').innerHTML = items
@@ -344,7 +346,7 @@
       .join('');
 
     const moreWrap = document.getElementById('news-more-wrap');
-    if (D.news.length > 9) {
+    if (D.news.length > 10) {
       moreWrap.innerHTML = `<button type="button" class="btn-outline" id="news-toggle-btn">${esc(newsExpanded ? U.showLess : U.showMore)}</button>`;
       document.getElementById('news-toggle-btn').addEventListener('click', () => {
         newsExpanded = !newsExpanded;
