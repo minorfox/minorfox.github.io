@@ -1255,6 +1255,7 @@ window.SITE_DATA = {
   honors: [
     { year: '2026.05', zh: '2026 年四川省大学生计算机设计大赛暨中国大学生计算机设计大赛四川省级赛（本科组）二等奖（指导教师，“语见”AI手语双向翻译与生成系统）', en: 'Faculty Advisor, 2nd Prize, 2026 Sichuan Collegiate Computer Design Competition (Yujian AI Sign Language System)' },
     { year: '2025', zh: '西南财经大学“十佳”女教职工', en: 'SWUFE "Top 10" Female Faculty Award' },
+    { year: '2025.04', zh: '第二届四川省大学生职业规划大赛全省决赛 金奖（指导教师）', en: 'Faculty Advisor, Gold Award, 2nd Sichuan Collegiate Career Planning Competition Provincial Finals' },
     { year: '2024.11', zh: '“建行杯”四川省国际大学生创新大赛（2024）铜奖 2 项（指导教师：《拓光星目-基于机器学习和物联网技术的助盲产品开拓者》《驿路相逢——基于智能小车的乡村物资运输解决方案》）', en: 'Faculty Advisor, Two Bronze Awards, Sichuan International College Students’ Innovation Competition (2024)' },
     { year: '2024', zh: '西南财经大学本科生毕业论文优秀指导教师', en: 'SWUFE Outstanding Undergraduate Thesis Advisor' },
     { year: '2023.12', zh: '第四届四川省大学生金融科技建模大赛 优秀指导教师（指导学生获省一等奖 1 项、省二等奖 1 项）', en: 'Outstanding Advisor (mentoring 1 First Prize & 1 Second Prize), 4th Sichuan Collegiate FinTech Modeling Contest' },
