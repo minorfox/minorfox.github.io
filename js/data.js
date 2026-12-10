@@ -132,8 +132,8 @@ window.SITE_DATA = {
     {
       date: '2026.10',
       tag: { zh: '伴学', en: 'Agent' },
-      zh: '上线微信公众号 <strong><a href="#project-wensi-lili">问思狸狸</a></strong> 与《人工智能与现代科技》课程伴学智能体 <strong>swufe问思</strong>，并在<a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU2OTc4NzQ5Ng==&action=getalbum&album_id=4754873356380274691#wechat_redirect" target="_blank" rel="noopener noreferrer">《元来如此》合集</a>连载交互式 AI 概念图文。',
-      en: 'Launched the <strong><a href="#project-wensi-lili">Wensi Lili (问思狸狸)</a></strong> WeChat Official Account and course-companion AI agent <strong>swufe问思</strong> for CST122, alongside the interactive <a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU2OTc4NzQ5Ng==&action=getalbum&album_id=4754873356380274691#wechat_redirect" target="_blank" rel="noopener noreferrer">Yuanlairuci article series</a>.',
+      zh: '上线微信公众号 <strong><a href="#project-wensi-lili">问思狸狸</a></strong> 与《人工智能与现代科技》课程伴学智能体 <strong>swufe问思</strong>，并在 <strong><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU2OTc4NzQ5Ng==&action=getalbum&album_id=4754873356380274691#wechat_redirect" target="_blank" rel="noopener noreferrer">《元来如此》合集</a></strong>连载交互式 AI 概念图文。',
+      en: 'Launched the <strong><a href="#project-wensi-lili">Wensi Lili (问思狸狸)</a></strong> WeChat Official Account and course-companion AI agent <strong>swufe问思</strong> for CST122, alongside the interactive <strong><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU2OTc4NzQ5Ng==&action=getalbum&album_id=4754873356380274691#wechat_redirect" target="_blank" rel="noopener noreferrer">Yuanlairuci article series</a></strong>.',
     },
     {
       date: '2026.09',
