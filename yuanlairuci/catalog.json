@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "title": "元来如此｜AI 概念阅读与两分钟科普",
   "course": "西南财经大学《人工智能与现代科技》（CST122）",
   "subtitle": "服务西南财经大学《人工智能与现代科技》（CST122）课程，从生活、校园与财经场景切入，打破直觉误区、讲透 AI 核心机制。",
@@ -47,12 +47,17 @@
       "no": "05",
       "date": "2026-12-09",
       "title": "AI的一整段回答，是怎样一步步“接”出来的？",
-      "url": "https://mp.weixin.qq.com/s/luciugA2b9fvEzzVbkLNHA",
+      "url": "https://mp.weixin.qq.com/s/luciugA2b9fvEzzVbkLNHA"
+    },
+    {
+      "no": "06",
+      "date": "2026-12-10",
+      "title": "聊天记录、上下文和记忆，为什么不是同一回事？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483849&idx=1&sn=9ff58d8c86f84c161276d14858ccda95&chksm=fd7c255c22d6cd964110df433c77272261279d5725c3bc798b91ea9e8d721a801adc37772979#rd",
       "isLatest": true
     }
   ],
   "upcomingTopics": [
-    "聊天记录、上下文与记忆",
     "算法、模型与训练",
     "什么是大模型",
     "查资料与改参数"
@@ -79,7 +84,8 @@
     {
       "code": "E04",
       "date": "2026-09-25",
-      "title": "什么是上下文窗口？它是AI的“脑容量”吗？"
+      "title": "什么是上下文窗口？它是AI的“脑容量”吗？",
+      "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483849&idx=1&sn=9ff58d8c86f84c161276d14858ccda95&chksm=fd7c255c22d6cd964110df433c77272261279d5725c3bc798b91ea9e8d721a801adc37772979#rd"
     },
     {
       "code": "E05",
