@@ -148,9 +148,9 @@ window.SITE_DATA = {
       en: 'Open-sourced the <strong><a href="https://github.com/minorfox/yujian-sign-translation" target="_blank" rel="noopener noreferrer">Yujian</a></strong> Chinese Sign Language translation repository (WeChat Mini Program MVP & local pose-based inference backend).',
     },
     {
-      date: '2026.06',
+      date: '2026.05',
       tag: { zh: '育人', en: 'Award' },
-      zh: '指导本科生团队开发的“语见”手语双向翻译与生成系统获 <strong>2026 年中国大学生计算机设计大赛四川省级赛二等奖</strong>。',
+      zh: '指导本科生团队开发的“语见”手语双向翻译与生成系统获 <strong>2026 年中国大学生计算机设计大赛四川省级赛（本科组）二等奖</strong>。',
       en: 'Mentored undergraduate team on the <strong>Yujian</strong> bidirectional sign language translation system, winning 2nd Prize at the 2026 Sichuan Collegiate Computer Design Competition.',
     },
     {
@@ -1253,12 +1253,16 @@ window.SITE_DATA = {
   },
 
   honors: [
-    { year: '2026', zh: '中国大学生计算机设计大赛四川省级赛二等奖（指导教师，“语见”手语系统）', en: 'Faculty Advisor, 2nd Prize, Sichuan Collegiate Computer Design Competition (Yujian)' },
+    { year: '2026.05', zh: '2026 年四川省大学生计算机设计大赛暨中国大学生计算机设计大赛四川省级赛（本科组）二等奖（指导教师，“语见”AI手语双向翻译与生成系统）', en: 'Faculty Advisor, 2nd Prize, 2026 Sichuan Collegiate Computer Design Competition (Yujian AI Sign Language System)' },
     { year: '2025', zh: '西南财经大学“十佳”女教职工', en: 'SWUFE "Top 10" Female Faculty Award' },
+    { year: '2024.11', zh: '“建行杯”四川省国际大学生创新大赛（2024）铜奖 2 项（指导教师：《拓光星目-基于机器学习和物联网技术的助盲产品开拓者》《驿路相逢——基于智能小车的乡村物资运输解决方案》）', en: 'Faculty Advisor, Two Bronze Awards, Sichuan International College Students’ Innovation Competition (2024)' },
     { year: '2024', zh: '西南财经大学本科生毕业论文优秀指导教师', en: 'SWUFE Outstanding Undergraduate Thesis Advisor' },
-    { year: '2023', zh: 'KSEM 2023 国际会议唯一最佳论文奖（Best Paper Award，第一作者）', en: 'Best Paper Award (Sole Winner, First Author), KSEM 2023' },
-    { year: '2023', zh: '西南财经大学课程思政教学比赛一等奖 & 优秀共产党员', en: '1st Prize, SWUFE Curriculum Innovation Competition & Outstanding Party Member' },
-    { year: '2022', zh: '四川省计算机学会科学技术一等奖（工业互联网国家二级节点平台关键技术与应用）', en: 'First Prize, Sichuan Computer Federation Science & Technology Award' },
+    { year: '2023.12', zh: '第四届四川省大学生金融科技建模大赛 优秀指导教师（指导学生获省一等奖 1 项、省二等奖 1 项）', en: 'Outstanding Advisor (mentoring 1 First Prize & 1 Second Prize), 4th Sichuan Collegiate FinTech Modeling Contest' },
+    { year: '2023.08', zh: 'KSEM 2023 国际会议唯一最佳论文奖（Best Paper Award，第一作者）', en: 'Best Paper Award (Sole Winner, First Author), KSEM 2023' },
+    { year: '2023.06', zh: '西南财经大学 2022—2023 年度优秀共产党员', en: 'SWUFE Outstanding Party Member (2022–2023)' },
+    { year: '2023.03', zh: '西南财经大学第五届“课程思政”教学竞赛暨优秀教案评选 一等奖', en: '1st Prize, 5th SWUFE Curriculum Ideological & Political Teaching Competition' },
+    { year: '2022.12', zh: '四川省计算机学会科学技术奖 一等奖（工业互联网国家二级节点平台关键技术与应用）', en: 'First Prize, Sichuan Computer Federation Science & Technology Award' },
+    { year: '2022.11', zh: '第三届四川省大学生金融科技建模大赛 二等奖（指导教师）', en: 'Faculty Advisor, 2nd Prize, 3rd Sichuan Collegiate FinTech Modeling Contest' },
   ],
 
   services: [
