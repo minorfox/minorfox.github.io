@@ -1247,10 +1247,22 @@ window.SITE_DATA = {
           en: 'An Integrated, Three-Tier Classified, Scenario-Driven & Multi-Faculty Collaborative AI General Education Curriculum Model for Industry-Focused Universities',
         },
       },
+      {
+        year: '2024.09',
+        level: { zh: '省级创新性实验项目 · 主持', en: 'Provincial Innovative Experimental Project · PI' },
+        title: {
+          zh: '四川省教育厅 2024 年省级普通本科高校创新性实验项目',
+          en: '2024 Sichuan Provincial Undergraduate Innovative Experimental Project',
+        },
+        desc: {
+          zh: '《普惠金融下的智能风控对话机器人实践》',
+          en: 'Intelligent Risk-Control Conversational Agent Practice for Inclusive Finance',
+        },
+      },
     ],
     courses: [
       {
-        level: { zh: '本科通识 · 省级高阶/一流课程', en: 'Undergrad · Provincial First-Class' },
+        level: { zh: '本科通识 · 省级高阶/一流课程 · 西南财经大学智慧课程', en: 'Undergrad · Provincial Advanced/First-Class · SWUFE Smart Course' },
         title: { zh: '人工智能与现代科技 (CST122)', en: 'Artificial Intelligence & Modern Technology (CST122)' },
         role: { zh: '课程组负责人', en: 'Course Lead' },
       },

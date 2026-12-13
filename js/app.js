@@ -553,7 +553,7 @@
     const leftHtml = `
       <h3 class="resume-title">${esc(U.resumeTeaching)}</h3>
       <div class="resume-item">
-        <h4>${esc(lang === 'zh' ? '四川省人工智能高阶课程 · 省线下一流课程' : 'Provincial Advanced & First-Class AI Course')}</h4>
+        <h4>${esc(lang === 'zh' ? '四川省人工智能高阶课程 · 省线下一流课程 · 西南财经大学智慧课程' : 'Provincial Advanced & First-Class AI Course · SWUFE Smart Course')}</h4>
         <h5>CST122 · 835 / 305 / 121</h5>
         <p>${esc(t(D.teaching.highlight))}</p>
       </div>
