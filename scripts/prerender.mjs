@@ -45,7 +45,7 @@ const jsonLd = {
       '@id': 'https://minorfox.github.io/#profilepage',
       url: 'https://minorfox.github.io/',
       name: '黄鹂 (Li Huang) · 西南财经大学副教授',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-13',
       isPartOf: { '@id': 'https://minorfox.github.io/#website' },
       mainEntity: { '@id': 'https://minorfox.github.io/#person' },
     },
@@ -111,7 +111,7 @@ const aboutMetaHtml = `
 
 const aboutBioHtml = P.bio.zh.map(p => `<p>${p}</p>`).join('\n            ');
 
-const newsHtml = D.news.slice(0, 10).map(n => `
+const newsHtml = D.news.slice(0, 11).map(n => `
         <div class="news-item">
           <span class="news-date">${esc(n.date)}</span>
           <span class="news-icon" aria-hidden="true"></span>
@@ -156,6 +156,7 @@ const projectsHtml =
   `<div class="projects-more-bar"><div class="projects-more-info"><span class="projects-more-title">更多论文开源代码</span><span class="projects-more-desc">已发表论文的实验与复现代码正按时间顺序陆续迁入 GitHub，单篇入口亦见<a href="#publications">学术论文</a>栏的 <code>[Code]</code> 链接。</span></div><a class="btn-outline btn-sm projects-more-btn" href="${esc(P.githubUrl)}?tab=repositories" target="_blank" rel="noopener noreferrer">Learn more →</a></div>`;
 
 const resumeLeftHtml = `<h3 class="resume-title">教学与课程建设</h3><div class="resume-item"><h4>四川省人工智能高阶课程 · 省线下一流课程</h4><h5>CST122 · 835 / 305 / 121</h5><p>${esc(t(D.teaching.highlight))}</p></div>` +
+  (D.teaching.projects || []).map(p => `<div class="resume-item"><h4>${esc(t(p.title))}</h4><h5>${esc(p.year)} · ${esc(t(p.level))}</h5><p>${esc(t(p.desc))}</p></div>`).join('') +
   D.teaching.courses.map(c => `<div class="resume-item"><h4>${esc(t(c.title))}</h4><h5>${esc(t(c.level))} · ${esc(t(c.role))}</h5></div>`).join('');
 
 const resumeRightHtml = `<h3 class="resume-title">荣誉与获奖</h3>` +
@@ -175,7 +176,7 @@ const contactGridHtml = `
       <div class="contact-item"><div><h4>电子邮箱</h4><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p></div></div>
       <div class="contact-item"><div><h4>学术与开源主页</h4><p><a href="${esc(P.scholarUrl)}" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="${esc(P.githubUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer">Echorial</a> · <a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">SWUFE</a> · <a href="${esc(P.yuanlairuciArticlesUrl)}">元来如此图文</a> · <a href="${esc(P.yuanlairuciVideosUrl)}">元来如此视频号</a></p></div></div>`;
 
-const v = '20261211';
+const v = '20261213';
 
 const html = `<!DOCTYPE html>
 <html lang="zh-CN">

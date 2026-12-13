@@ -332,7 +332,7 @@
     const U = UI[lang];
     document.getElementById('news-heading').textContent = U.newsHeading;
 
-    const visibleCount = newsExpanded ? D.news.length : Math.min(10, D.news.length);
+    const visibleCount = newsExpanded ? D.news.length : Math.min(11, D.news.length);
     const items = D.news.slice(0, visibleCount);
 
     document.getElementById('news-list').innerHTML = items
@@ -346,7 +346,7 @@
       .join('');
 
     const moreWrap = document.getElementById('news-more-wrap');
-    if (D.news.length > 10) {
+    if (D.news.length > 11) {
       moreWrap.innerHTML = `<button type="button" class="btn-outline" id="news-toggle-btn">${esc(newsExpanded ? U.showLess : U.showMore)}</button>`;
       document.getElementById('news-toggle-btn').addEventListener('click', () => {
         newsExpanded = !newsExpanded;
@@ -557,6 +557,13 @@
         <h5>CST122 · 835 / 305 / 121</h5>
         <p>${esc(t(D.teaching.highlight))}</p>
       </div>
+      ${(D.teaching.projects || []).map(p => `
+        <div class="resume-item">
+          <h4>${esc(t(p.title))}</h4>
+          <h5>${esc(p.year)} · ${esc(t(p.level))}</h5>
+          <p>${esc(t(p.desc))}</p>
+        </div>
+      `).join('')}
       ${D.teaching.courses.map(c => `
         <div class="resume-item">
           <h4>${esc(t(c.title))}</h4>

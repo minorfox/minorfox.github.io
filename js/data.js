@@ -101,6 +101,12 @@ window.SITE_DATA = {
   news: [
     {
       date: '2026.12',
+      tag: { zh: '教学', en: 'Teaching' },
+      zh: '牵头完成的教学案例<strong>《从数据中发现规律——分类模型的受控对照与证据复核》</strong>入选教育部高等学校计算与智能教学指导委员会<strong>全国高校计算与智能类课程教学内容设计优秀案例</strong>（排名第一）；主持申报的《“一体贯通、三层分类、场景驱动、多师协同”的行业类高校人工智能通识课程建设模式》获批<strong>四川省教育厅 2026 年高等教育高质量发展专项</strong>省级教学改革研究项目。',
+      en: 'Led the teaching case <strong>"Discovering Patterns from Data: Controlled Comparisons and Evidence Verification for Classification Models"</strong> (first author), selected as an <strong>Outstanding Teaching Content Design Case</strong> by the MOE Advisory Committee on Computing & Intelligence Education; awarded a <strong>2026 Sichuan Provincial Higher Education High-Quality Development Teaching Reform Project</strong> as PI.',
+    },
+    {
+      date: '2026.12',
       tag: { zh: '工具', en: 'Release' },
       zh: '<strong><a href="https://github.com/minorfox/FoxReader/releases/tag/v0.5.0" target="_blank" rel="noopener noreferrer">FoxReader v0.5.0</a></strong> 更新发布：新增内置多源 <strong>LLM 论文伴读与分析</strong>（4 个一键学术分析预设、流式多轮对话、<code>[P.x]</code> 页码联动跳转、本地加密多模型 API / Ollama 与免配置网页 AI 联动），并同步支持 Chrome/Edge 一键导入扩展。',
       en: 'Released <strong><a href="https://github.com/minorfox/FoxReader/releases/tag/v0.5.0" target="_blank" rel="noopener noreferrer">FoxReader v0.5.0</a></strong>, adding built-in multi-provider <strong>LLM companion reading & analysis</strong> (4 academic presets, streaming Q&A, clickable <code>[P.x]</code> page jumps, locally encrypted API/Ollama keys, and zero-config Web AI) alongside a Chrome/Edge 1-click import extension.',
@@ -1228,6 +1234,20 @@ window.SITE_DATA = {
       { value: '305', zh: '探究问题点', en: 'Problem Nodes' },
       { value: '121', zh: '能力映射项', en: 'Competencies' },
     ],
+    projects: [
+      {
+        year: '2026.12',
+        level: { zh: '省级教改项目 · 主持', en: 'Provincial Teaching Reform Project · PI' },
+        title: {
+          zh: '四川省教育厅 2026 年高等教育高质量发展专项',
+          en: '2026 Sichuan Higher Education High-Quality Development Teaching Reform Project',
+        },
+        desc: {
+          zh: '《“一体贯通、三层分类、场景驱动、多师协同”的行业类高校人工智能通识课程建设模式》',
+          en: 'An Integrated, Three-Tier Classified, Scenario-Driven & Multi-Faculty Collaborative AI General Education Curriculum Model for Industry-Focused Universities',
+        },
+      },
+    ],
     courses: [
       {
         level: { zh: '本科通识 · 省级高阶/一流课程', en: 'Undergrad · Provincial First-Class' },
@@ -1253,6 +1273,7 @@ window.SITE_DATA = {
   },
 
   honors: [
+    { year: '2026.12', zh: '全国高校计算与智能类课程教学内容设计优秀案例（第一完成人，教育部高等学校计算与智能教学指导委员会，《从数据中发现规律——分类模型的受控对照与证据复核》）', en: 'Outstanding Teaching Content Design Case (Lead Author), MOE Advisory Committee on Computing & Intelligence Education' },
     { year: '2026.05', zh: '2026 年四川省大学生计算机设计大赛暨中国大学生计算机设计大赛四川省级赛（本科组）二等奖（指导教师，“语见”AI手语双向翻译与生成系统）', en: 'Faculty Advisor, 2nd Prize, 2026 Sichuan Collegiate Computer Design Competition (Yujian AI Sign Language System)' },
     { year: '2025', zh: '西南财经大学“十佳”女教职工', en: 'SWUFE "Top 10" Female Faculty Award' },
     { year: '2025.04', zh: '第二届四川省大学生职业规划大赛全省决赛 金奖（指导教师）', en: 'Faculty Advisor, Gold Award, 2nd Sichuan Collegiate Career Planning Competition Provincial Finals' },
