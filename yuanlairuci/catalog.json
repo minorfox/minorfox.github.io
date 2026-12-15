@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-15",
   "title": "元来如此｜AI 概念阅读与两分钟科普",
   "course": "西南财经大学《人工智能与现代科技》（CST122）",
   "subtitle": "服务西南财经大学《人工智能与现代科技》（CST122）课程，从生活、校园与财经场景切入，打破直觉误区、讲透 AI 核心机制。",
@@ -59,13 +59,18 @@
       "no": "07",
       "date": "2026-12-11",
       "title": "模型与训练：AI到底在改什么？",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483857&idx=1&sn=ba4c023014ccfc2f4a519b79cb5b8404&chksm=fd506d45dfdd6b1a7b5223a5c6bd5f6a8f7fe35781429fb5d176ef0dc68db0056b94a3c40a00#rd",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483857&idx=1&sn=ba4c023014ccfc2f4a519b79cb5b8404&chksm=fd506d45dfdd6b1a7b5223a5c6bd5f6a8f7fe35781429fb5d176ef0dc68db0056b94a3c40a00#rd"
+    },
+    {
+      "no": "08",
+      "date": "2026-12-15",
+      "title": "查资料还是改参数？上传文档、RAG 与模型训练的区别",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483861&idx=1&sn=5ba8e2cad54023667b70ff702390fc39&chksm=fd7eafe8f53ef0c59a37ea69634987752ff5b81aab22a9659e679dc5ff92804e4d4002206c5e#rd",
       "isLatest": true
     }
   ],
   "upcomingTopics": [
-    "什么是大模型",
-    "查资料与改参数"
+    "什么是大模型"
   ],
   "videos": [
     {
@@ -95,7 +100,8 @@
     {
       "code": "E05",
       "date": "2026-09-26",
-      "title": "上传资料和模型训练有什么区别？上传一份资料算训练模型吗？"
+      "title": "上传资料和模型训练有什么区别？上传一份资料算训练模型吗？",
+      "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483861&idx=1&sn=5ba8e2cad54023667b70ff702390fc39&chksm=fd7eafe8f53ef0c59a37ea69634987752ff5b81aab22a9659e679dc5ff92804e4d4002206c5e#rd"
     },
     {
       "code": "E06",
