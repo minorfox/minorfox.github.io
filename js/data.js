@@ -101,6 +101,12 @@ window.SITE_DATA = {
   news: [
     {
       date: '2026.12',
+      tag: { zh: '教改', en: 'Grant' },
+      zh: '主持申报的<strong>《科技型中小企业智能画像实战教学案例建设》</strong>获批教育部高等学校计算与智能教学指导委员会与华为联合设立的<strong>面向“计算+智能”通识课程教学改革项目｜华为专项（2026–2027年）</strong>立项资助（实践教学案例建设）。',
+      en: 'Awarded a <strong>2026–2027 MOE Computing & Intelligence Advisory Committee – Huawei Joint Teaching Reform Special Grant</strong> as PI for <strong>"Intelligent Profiling of Tech SMEs: Practical Teaching Case Construction"</strong> (Practical Teaching Case Track).',
+    },
+    {
+      date: '2026.12',
       tag: { zh: '教学', en: 'Teaching' },
       zh: '牵头完成的教学案例<strong>《从数据中发现规律——分类模型的受控对照与证据复核》</strong>入选教育部高等学校计算与智能教学指导委员会<strong>全国高校计算与智能类课程教学内容设计优秀案例</strong>（排名第一）；主持申报的《“一体贯通、三层分类、场景驱动、多师协同”的行业类高校人工智能通识课程建设模式》获批<strong>四川省教育厅 2026 年高等教育高质量发展专项</strong>省级教学改革研究项目。',
       en: 'Led the teaching case <strong>"Discovering Patterns from Data: Controlled Comparisons and Evidence Verification for Classification Models"</strong> (first author), selected as an <strong>Outstanding Teaching Content Design Case</strong> by the MOE Advisory Committee on Computing & Intelligence Education; awarded a <strong>2026 Sichuan Provincial Higher Education High-Quality Development Teaching Reform Project</strong> as PI.',
@@ -1235,6 +1241,18 @@ window.SITE_DATA = {
       { value: '121', zh: '能力映射项', en: 'Competencies' },
     ],
     projects: [
+      {
+        year: '2026.12',
+        level: { zh: '教指委 × 华为专项 · 主持', en: 'MOE Committee × Huawei Special Grant · PI' },
+        title: {
+          zh: '教育部高等学校计算与智能教学指导委员会｜华为专项（2026–2027年）',
+          en: 'MOE Computing & Intelligence Advisory Committee – Huawei Special Project (2026–2027)',
+        },
+        desc: {
+          zh: '《科技型中小企业智能画像实战教学案例建设》（面向“计算+智能”通识课程教学改革项目 · 实践教学案例建设）',
+          en: 'Intelligent Profiling of Tech SMEs: Practical Teaching Case Construction (Computing + Intelligence General Education Reform)',
+        },
+      },
       {
         year: '2026.12',
         level: { zh: '省级教改项目 · 主持', en: 'Provincial Teaching Reform Project · PI' },

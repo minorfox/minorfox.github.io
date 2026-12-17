@@ -45,7 +45,7 @@ const jsonLd = {
       '@id': 'https://minorfox.github.io/#profilepage',
       url: 'https://minorfox.github.io/',
       name: '黄鹂 (Li Huang) · 西南财经大学副教授',
-      dateModified: '2026-12-15',
+      dateModified: '2026-12-17',
       isPartOf: { '@id': 'https://minorfox.github.io/#website' },
       mainEntity: { '@id': 'https://minorfox.github.io/#person' },
     },
@@ -111,7 +111,7 @@ const aboutMetaHtml = `
 
 const aboutBioHtml = P.bio.zh.map(p => `<p>${p}</p>`).join('\n            ');
 
-const newsHtml = D.news.slice(0, 11).map(n => `
+const newsHtml = D.news.slice(0, 12).map(n => `
         <div class="news-item">
           <span class="news-date">${esc(n.date)}</span>
           <span class="news-icon" aria-hidden="true"></span>
@@ -176,7 +176,7 @@ const contactGridHtml = `
       <div class="contact-item"><div><h4>电子邮箱</h4><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p></div></div>
       <div class="contact-item"><div><h4>学术与开源主页</h4><p><a href="${esc(P.scholarUrl)}" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="${esc(P.githubUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer">Echorial</a> · <a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">SWUFE</a> · <a href="${esc(P.yuanlairuciArticlesUrl)}">元来如此图文</a> · <a href="${esc(P.yuanlairuciVideosUrl)}">元来如此视频号</a></p></div></div>`;
 
-const v = '20261215';
+const v = '20261217';
 
 const html = `<!DOCTYPE html>
 <html lang="zh-CN">
