@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-18",
   "title": "元来如此｜AI 概念阅读与两分钟科普",
   "course": "西南财经大学《人工智能与现代科技》（CST122）",
   "subtitle": "服务西南财经大学《人工智能与现代科技》（CST122）课程，从生活、校园与财经场景切入，打破直觉误区、讲透 AI 核心机制。",
@@ -65,7 +65,13 @@
       "no": "08",
       "date": "2026-12-15",
       "title": "查资料还是改参数？上传文档、RAG 与模型训练的区别",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483861&idx=1&sn=5ba8e2cad54023667b70ff702390fc39&chksm=fd7eafe8f53ef0c59a37ea69634987752ff5b81aab22a9659e679dc5ff92804e4d4002206c5e#rd",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483861&idx=1&sn=5ba8e2cad54023667b70ff702390fc39&chksm=fd7eafe8f53ef0c59a37ea69634987752ff5b81aab22a9659e679dc5ff92804e4d4002206c5e#rd"
+    },
+    {
+      "no": "09",
+      "date": "2026-12-18",
+      "title": "什么是提示词？为什么换个问法，回答就变了？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483875&idx=1&sn=a211e4e710295312637e5b3bd8c6a041&chksm=fdab1b79009444bfbfebaf142bb6c86756d8bcd2dbd033b3e74f99b1fa04a7bab1d9cd55b5f3#rd",
       "isLatest": true
     }
   ],
@@ -106,7 +112,8 @@
     {
       "code": "E06",
       "date": "2026-09-30",
-      "title": "什么是提示词？怎么把想让AI做的任务说明白？"
+      "title": "什么是提示词？怎么把想让AI做的任务说明白？",
+      "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483875&idx=1&sn=a211e4e710295312637e5b3bd8c6a041&chksm=fdab1b79009444bfbfebaf142bb6c86756d8bcd2dbd033b3e74f99b1fa04a7bab1d9cd55b5f3#rd"
     },
     {
       "code": "E07",
