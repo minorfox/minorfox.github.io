@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-21",
   "title": "元来如此｜AI 概念阅读与两分钟科普",
   "course": "西南财经大学《人工智能与现代科技》（CST122）",
   "subtitle": "服务西南财经大学《人工智能与现代科技》（CST122）课程，从生活、校园与财经场景切入，打破直觉误区、讲透 AI 核心机制。",
@@ -14,6 +14,7 @@
     "wechatAlbumUrl": "https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU2OTc4NzQ5Ng==&action=getalbum&album_id=4754873356380274691#wechat_redirect",
     "videoChannelName": "元来如此-两分钟一个AI概念",
     "videoCollectionName": "大模型与智能体",
+    "videoCollectionNames": ["AI底层思维", "大模型与智能体"],
     "agentName": "swufe问思",
     "agentScope": "仅限西南财经大学《人工智能与现代科技》（CST122）课程学习使用",
     "agentGuide": "关注微信公众号「问思狸狸」后，在对话框直接发送课程概念疑问或实验报错图片即可互动；如需清除上下文记忆、从头再聊，请单独发送“重新开始”。"
@@ -78,74 +79,100 @@
   "upcomingTopics": [
     "什么是大模型"
   ],
-  "videos": [
+  "videoCollections": [
     {
-      "code": "E01",
-      "date": "2026-09-13",
-      "title": "什么是词元？词元就是词吗？",
-      "articleUrl": "https://mp.weixin.qq.com/s/fHb6y3_3WZQcj8xpa_Zdtw"
+      "id": "ai-foundations",
+      "name": "AI底层思维",
+      "subtitle": "从基础概念与智能边界切入，拆解“像人即会思考”等底层直觉误区",
+      "color": "#1E5641",
+      "videos": [
+        {
+          "code": "01",
+          "date": "2026-12-21",
+          "title": "什么是图灵测试？AI聊得这么像人，真的会思考吗？",
+          "isLatest": true
+        }
+      ]
     },
     {
-      "code": "E02",
-      "date": "2026-09-16",
-      "title": "什么是词向量？它是AI的文字吗？",
-      "articleUrl": "https://mp.weixin.qq.com/s/ivboEORLw_GX4Ai5IVm7lg"
-    },
-    {
-      "code": "E03",
-      "date": "2026-09-25",
-      "title": "大语言模型是怎么进行生成的？",
-      "articleUrl": "https://mp.weixin.qq.com/s/luciugA2b9fvEzzVbkLNHA"
-    },
-    {
-      "code": "E04",
-      "date": "2026-09-25",
-      "title": "什么是上下文窗口？它是AI的“脑容量”吗？",
-      "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483849&idx=1&sn=9ff58d8c86f84c161276d14858ccda95&chksm=fd7c255c22d6cd964110df433c77272261279d5725c3bc798b91ea9e8d721a801adc37772979#rd"
-    },
-    {
-      "code": "E05",
-      "date": "2026-09-26",
-      "title": "上传资料和模型训练有什么区别？上传一份资料算训练模型吗？",
-      "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483861&idx=1&sn=5ba8e2cad54023667b70ff702390fc39&chksm=fd7eafe8f53ef0c59a37ea69634987752ff5b81aab22a9659e679dc5ff92804e4d4002206c5e#rd"
-    },
-    {
-      "code": "E06",
-      "date": "2026-09-30",
-      "title": "什么是提示词？怎么把想让AI做的任务说明白？",
-      "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483875&idx=1&sn=a211e4e710295312637e5b3bd8c6a041&chksm=fdab1b79009444bfbfebaf142bb6c86756d8bcd2dbd033b3e74f99b1fa04a7bab1d9cd55b5f3#rd"
-    },
-    {
-      "code": "E07",
-      "date": "2026-10-01",
-      "title": "什么是少样本示例与上下文学习？"
-    },
-    {
-      "code": "E08",
-      "date": "2026-10-07",
-      "title": "什么是大模型幻觉？"
-    },
-    {
-      "code": "E09",
-      "date": "2026-10-11",
-      "title": "什么是检索增强生成？"
-    },
-    {
-      "code": "E10",
-      "date": "2026-10-31",
-      "title": "引用和证据有什么区别？AI都给出引用文献了，还能出错吗？"
-    },
-    {
-      "code": "E11",
-      "date": "2026-11-29",
-      "title": "大模型和智能体有什么区别？Agent是更厉害的大模型吗？",
-      "articleUrl": "https://mp.weixin.qq.com/s/5X6AzB9aRt7AA8mm83DWfg"
-    },
-    {
-      "code": "E12",
-      "date": "2026-12-06",
-      "title": "什么是智能体的权限边界？AI会干活了，人就能休息了吗？",
-      "isLatest": true
+      "id": "llm-agents",
+      "name": "大模型与智能体",
+      "subtitle": "涵盖词元、词向量、生成机制、上下文、RAG、幻觉、智能体与安全边界",
+      "color": "#1d4fb8",
+      "videos": [
+        {
+          "code": "E01",
+          "date": "2026-09-13",
+          "title": "什么是词元？词元就是词吗？",
+          "articleUrl": "https://mp.weixin.qq.com/s/fHb6y3_3WZQcj8xpa_Zdtw"
+        },
+        {
+          "code": "E02",
+          "date": "2026-09-16",
+          "title": "什么是词向量？它是AI的文字吗？",
+          "articleUrl": "https://mp.weixin.qq.com/s/ivboEORLw_GX4Ai5IVm7lg"
+        },
+        {
+          "code": "E03",
+          "date": "2026-09-25",
+          "title": "大语言模型是怎么进行生成的？",
+          "articleUrl": "https://mp.weixin.qq.com/s/luciugA2b9fvEzzVbkLNHA"
+        },
+        {
+          "code": "E04",
+          "date": "2026-09-25",
+          "title": "什么是上下文窗口？它是AI的“脑容量”吗？",
+          "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483849&idx=1&sn=9ff58d8c86f84c161276d14858ccda95&chksm=fd7c255c22d6cd964110df433c77272261279d5725c3bc798b91ea9e8d721a801adc37772979#rd"
+        },
+        {
+          "code": "E05",
+          "date": "2026-09-26",
+          "title": "上传资料和模型训练有什么区别？上传一份资料算训练模型吗？",
+          "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483861&idx=1&sn=5ba8e2cad54023667b70ff702390fc39&chksm=fd7eafe8f53ef0c59a37ea69634987752ff5b81aab22a9659e679dc5ff92804e4d4002206c5e#rd"
+        },
+        {
+          "code": "E06",
+          "date": "2026-09-30",
+          "title": "什么是提示词？怎么把想让AI做的任务说明白？",
+          "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483875&idx=1&sn=a211e4e710295312637e5b3bd8c6a041&chksm=fdab1b79009444bfbfebaf142bb6c86756d8bcd2dbd033b3e74f99b1fa04a7bab1d9cd55b5f3#rd"
+        },
+        {
+          "code": "E07",
+          "date": "2026-10-01",
+          "title": "什么是少样本示例与上下文学习？"
+        },
+        {
+          "code": "E08",
+          "date": "2026-10-07",
+          "title": "什么是大模型幻觉？"
+        },
+        {
+          "code": "E09",
+          "date": "2026-10-11",
+          "title": "什么是检索增强生成？"
+        },
+        {
+          "code": "E10",
+          "date": "2026-10-31",
+          "title": "引用和证据有什么区别？AI都给出引用文献了，还能出错吗？"
+        },
+        {
+          "code": "E11",
+          "date": "2026-11-29",
+          "title": "大模型和智能体有什么区别？Agent是更厉害的大模型吗？",
+          "articleUrl": "https://mp.weixin.qq.com/s/5X6AzB9aRt7AA8mm83DWfg"
+        },
+        {
+          "code": "E12",
+          "date": "2026-12-06",
+          "title": "什么是智能体的权限边界？AI会干活了，人就能休息了吗？"
+        },
+        {
+          "code": "E13",
+          "date": "2026-12-12",
+          "title": "什么是提示注入？简历藏行白字，就能骗过AI吗？"
+        }
+      ]
     }
   ]
 }

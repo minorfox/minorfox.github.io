@@ -519,6 +519,51 @@ button {
   color: var(--heading);
 }
 
+.video-collections {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.video-collection-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin: 0 0 6px;
+}
+
+.video-collection-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--brand-blue);
+  flex-shrink: 0;
+}
+
+.video-collection-title {
+  margin: 0;
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--heading);
+}
+
+.video-collection-count {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  padding: 1px 8px;
+  border-radius: 999px;
+}
+
+.video-collection-sub {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
 .video-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

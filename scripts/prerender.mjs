@@ -45,7 +45,7 @@ const jsonLd = {
       '@id': 'https://minorfox.github.io/#profilepage',
       url: 'https://minorfox.github.io/',
       name: '黄鹂 (Li Huang) · 西南财经大学副教授',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-21',
       isPartOf: { '@id': 'https://minorfox.github.io/#website' },
       mainEntity: { '@id': 'https://minorfox.github.io/#person' },
     },
@@ -176,7 +176,7 @@ const contactGridHtml = `
       <div class="contact-item"><div><h4>电子邮箱</h4><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p></div></div>
       <div class="contact-item"><div><h4>学术与开源主页</h4><p><a href="${esc(P.scholarUrl)}" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="${esc(P.githubUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="${esc(P.echorialUrl)}" target="_blank" rel="noopener noreferrer">Echorial</a> · <a href="${esc(P.swufeUrl)}" target="_blank" rel="noopener noreferrer">SWUFE</a> · <a href="${esc(P.yuanlairuciArticlesUrl)}">元来如此图文</a> · <a href="${esc(P.yuanlairuciVideosUrl)}">元来如此视频号</a></p></div></div>`;
 
-const v = '20261218';
+const v = '20261221';
 
 const html = `<!DOCTYPE html>
 <html lang="zh-CN">
@@ -418,9 +418,16 @@ const catalogPath = path.join(columnDir, 'catalog.json');
 if (fs.existsSync(catalogPath)) {
   const C = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
   const articles = C.articles || [];
-  const videos = C.videos || [];
   const upcoming = C.upcomingTopics || [];
   const ch = C.channels || {};
+  const videoCollections = (Array.isArray(C.videoCollections) && C.videoCollections.length)
+    ? C.videoCollections
+    : [{ id: 'default', name: ch.videoCollectionName || '视频号合集', color: '#1d4fb8', videos: C.videos || [] }];
+  const totalVideos = videoCollections.reduce((sum, col) => sum + (col.videos ? col.videos.length : 0), 0);
+  const collectionNamesSummary = videoCollections.map(c => `「${c.name}」`).join('、');
+  const videoBadgeText = videoCollections.length > 1
+    ? `共 ${videoCollections.length} 个合集 · ${totalVideos} 集`
+    : `已发 ${totalVideos} 集`;
 
   const colJsonLd = {
     '@context': 'https://schema.org',
@@ -466,23 +473,39 @@ if (fs.existsSync(catalogPath)) {
 
   const upcomingHtml = upcoming.map(topic => `<span class="upcoming-tag">${esc(topic)}</span>`).join('');
 
-  const videoItemsHtml = videos.map(vid => {
-    const latestTag = vid.isLatest ? '<span class="tag-latest">最新</span>' : '';
-    const companion = vid.articleUrl
-      ? `<a class="video-article-link" href="${esc(vid.articleUrl)}" rel="noopener">[读配套图文]</a>`
-      : '';
-    return `
-          <article class="video-item">
-            <span class="video-code">${esc(vid.code)}</span>
-            <div class="video-body">
-              <h3 class="video-title">${esc(vid.title)}</h3>
-              <div class="video-meta">
-                <span>${esc(vid.date)}</span>
-                ${latestTag}
-                ${companion}
+  const videoCollectionsHtml = videoCollections.map(col => {
+    const color = col.color || '#1d4fb8';
+    const vids = col.videos || [];
+    const subHtml = col.subtitle ? `<p class="video-collection-sub">${esc(col.subtitle)}</p>` : '';
+    const cardsHtml = vids.map(vid => {
+      const latestTag = vid.isLatest ? '<span class="tag-latest">最新</span>' : '';
+      const companion = vid.articleUrl
+        ? `<a class="video-article-link" href="${esc(vid.articleUrl)}" rel="noopener">[读配套图文]</a>`
+        : '';
+      return `
+            <article class="video-item">
+              <span class="video-code" style="background:${esc(color)}">${esc(vid.code)}</span>
+              <div class="video-body">
+                <h4 class="video-title">${esc(vid.title)}</h4>
+                <div class="video-meta">
+                  <span>${esc(vid.date)}</span>
+                  ${latestTag}
+                  ${companion}
+                </div>
               </div>
+            </article>`;
+    }).join('');
+    return `
+          <div class="video-collection" id="collection-${esc(col.id)}">
+            <div class="video-collection-head">
+              <span class="video-collection-dot" style="background:${esc(color)}" aria-hidden="true"></span>
+              <h3 class="video-collection-title">合集「${esc(col.name)}」</h3>
+              <span class="video-collection-count">已发 ${vids.length} 集</span>
             </div>
-          </article>`;
+            ${subHtml}
+            <div class="video-grid">${cardsHtml}
+            </div>
+          </div>`;
   }).join('');
 
   const columnHtml = `<!DOCTYPE html>
@@ -560,7 +583,7 @@ ${JSON.stringify(colJsonLd, null, 2)}
 
         <nav class="jump-strip" aria-label="栏目目录跳转">
           <a class="jump-pill" href="#articles">公众号图文目录 <span class="jump-count" id="jump-article-count">${articles.length}</span></a>
-          <a class="jump-pill" href="#videos">视频号合集 <span class="jump-count" id="jump-video-count">${videos.length}</span></a>
+          <a class="jump-pill" href="#videos">视频号合集 <span class="jump-count" id="jump-video-count">${totalVideos}</span></a>
         </nav>
       </div>
     </section>
@@ -587,13 +610,13 @@ ${JSON.stringify(colJsonLd, null, 2)}
       </div>
     </section>
 
-    <!-- 3. 视频号「大模型与智能体」合集目录 -->
+    <!-- 3. 视频号合集目录 -->
     <section id="videos" class="section">
       <div class="wrap">
         <div class="section-head">
           <div class="section-title-group">
-            <h2 class="section-title">视频号「${esc(ch.videoCollectionName)}」合集</h2>
-            <span class="section-badge" id="video-count">已发 ${videos.length} 集</span>
+            <h2 class="section-title">视频号合集目录</h2>
+            <span class="section-badge" id="video-count">${esc(videoBadgeText)}</span>
           </div>
           <button
             type="button"
@@ -604,10 +627,10 @@ ${JSON.stringify(colJsonLd, null, 2)}
         </div>
 
         <div class="video-guide">
-          <span>在微信「视频号」搜索 <strong>${esc(ch.videoChannelName)}</strong>，进入合集 <strong>「${esc(ch.videoCollectionName)}」</strong> 即可按集观看（每集约 2–3 分钟）。</span>
+          <span>在微信「视频号」搜索 <strong>${esc(ch.videoChannelName)}</strong>，进入合集 <strong>${esc(collectionNamesSummary)}</strong> 即可按集观看（每集约 2–3 分钟）。</span>
         </div>
 
-        <div class="video-grid" id="video-grid">${videoItemsHtml}
+        <div class="video-collections" id="video-collections">${videoCollectionsHtml}
         </div>
       </div>
     </section>
@@ -633,5 +656,5 @@ ${JSON.stringify(colJsonLd, null, 2)}
 `;
 
   fs.writeFileSync(path.join(columnDir, 'index.html'), columnHtml, 'utf8');
-  console.log('COLUMN_PRERENDER_OK', 'bytes=' + Buffer.byteLength(columnHtml, 'utf8'), 'articles=' + articles.length, 'videos=' + videos.length);
+  console.log('COLUMN_PRERENDER_OK', 'bytes=' + Buffer.byteLength(columnHtml, 'utf8'), 'articles=' + articles.length, 'collections=' + videoCollections.length, 'videos=' + totalVideos);
 }

@@ -1190,13 +1190,13 @@ window.SITE_DATA = {
         en: 'Two-minute counter-intuitive AI concept explainer video series on WeChat Channels',
       },
       description: {
-        zh: '微信视频号「元来如此-两分钟一个AI概念」以“反直觉祛魅”为核心，每条 2–3 分钟，结合校园日常、财经经管与学术核验场景，打碎一个常见误解、讲透一个核心机制。首批 12 集（涵盖词元、词向量、逐步生成、上下文窗口、上传资料≠训练模型、提示词、上下文学习、幻觉、RAG、引用与证据、大模型与智能体、智能体权限边界）已全部收录于合集「大模型与智能体」，并与「问思狸狸」公众号图文及伴学知识库联动更新。',
-        en: 'WeChat Channels series ("元来如此-两分钟一个AI概念") dedicated to counter-intuitive AI demystification. Each 2–3 minute episode unpacks one core AI concept using campus, finance, and academic verification scenarios. The first 12 episodes—spanning tokens, embeddings, autoregressive generation, context windows, RAG, hallucinations, citation verification, LLMs vs. Agents, and agent permission boundaries—are curated under the "LLMs & Agents" collection and linked with Wensi Lili articles.',
+        zh: '微信视频号「元来如此-两分钟一个AI概念」以“反直觉祛魅”为核心，每条 2–3 分钟，结合校园日常、财经经管与学术核验场景，打碎一个常见误解、讲透一个核心机制。现已开设两大合集、累计发布 14 集：合集「大模型与智能体」（13 集，涵盖词元、词向量、逐步生成、上下文窗口、上传资料≠训练模型、提示词、上下文学习、幻觉、RAG、引用与证据、大模型与智能体、权限边界与提示注入）及新开合集「AI底层思维」（首集图灵测试与 AI 边界），并与「问思狸狸」公众号图文及伴学知识库联动更新。',
+        en: 'WeChat Channels series ("元来如此-两分钟一个AI概念") dedicated to counter-intuitive AI demystification. Each 2–3 minute episode unpacks one core AI concept using campus, finance, and academic verification scenarios. Now spanning 14 episodes across 2 collections—"LLMs & Agents" (13 episodes covering tokens, embeddings, generation, context windows, RAG, hallucinations, citations, agents, permission boundaries, and prompt injection) and the newly launched "AI Foundations" collection (starting with the Turing Test & AI boundaries)—cross-linked with Wensi Lili articles.',
       },
-      stack: ['WeChat Channels', 'AI Literacy', '大模型与智能体（已发 12 集）', '反直觉科普'],
+      stack: ['WeChat Channels', 'AI Literacy', '2 个合集 · 已发 14 集', '反直觉科普'],
       highlights: {
-        zh: ['每集 2–3 分钟讲透一个 AI 核心概念与常见误区', '「大模型与智能体」合集已连续发布 12 集（E01–E12）', '口播视频 → 公众号图文 → 课程伴学知识库联动'],
-        en: ['2–3 min episodes unpacking one AI mechanism per video', '12 episodes (E01–E12) live in the "LLMs & Agents" collection', 'Cross-linked with WeChat articles & course knowledge base'],
+        zh: ['每集 2–3 分钟讲透一个 AI 核心概念与常见误区', '「大模型与智能体」13 集（E01–E13）+ 新合集「AI底层思维」已开播', '口播视频 → 公众号图文 → 课程伴学知识库联动'],
+        en: ['2–3 min episodes unpacking one AI mechanism per video', '14 episodes live across "LLMs & Agents" (13) and "AI Foundations" (1)', 'Cross-linked with WeChat articles & course knowledge base'],
       },
       links: [
         { label: { zh: '进入专栏页', en: 'Column Page' }, url: 'https://minorfox.github.io/yuanlairuci/' },

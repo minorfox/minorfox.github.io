@@ -74,8 +74,15 @@
     if (!data) return;
 
     var articles = Array.isArray(data.articles) ? data.articles : [];
-    var videos = Array.isArray(data.videos) ? data.videos : [];
     var upcoming = Array.isArray(data.upcomingTopics) ? data.upcomingTopics : [];
+    var collections = Array.isArray(data.videoCollections) && data.videoCollections.length
+      ? data.videoCollections
+      : (Array.isArray(data.videos) && data.videos.length
+        ? [{ id: 'default', name: (data.channels && data.channels.videoCollectionName) || '视频号合集', color: '#1d4fb8', videos: data.videos }]
+        : []);
+    var totalVideos = collections.reduce(function (sum, col) {
+      return sum + (Array.isArray(col.videos) ? col.videos.length : 0);
+    }, 0);
 
     var elArticleCount = document.getElementById('article-count');
     var elJumpArticleCount = document.getElementById('jump-article-count');
@@ -83,8 +90,12 @@
     var elJumpVideoCount = document.getElementById('jump-video-count');
     if (elArticleCount) elArticleCount.textContent = '共 ' + articles.length + ' 篇';
     if (elJumpArticleCount) elJumpArticleCount.textContent = String(articles.length);
-    if (elVideoCount) elVideoCount.textContent = '已发 ' + videos.length + ' 集';
-    if (elJumpVideoCount) elJumpVideoCount.textContent = String(videos.length);
+    if (elVideoCount) {
+      elVideoCount.textContent = collections.length > 1
+        ? ('共 ' + collections.length + ' 个合集 · ' + totalVideos + ' 集')
+        : ('已发 ' + totalVideos + ' 集');
+    }
+    if (elJumpVideoCount) elJumpVideoCount.textContent = String(totalVideos);
 
     var articleList = document.getElementById('article-list');
     if (articleList && articles.length) {
@@ -117,25 +128,41 @@
       }).join('');
     }
 
-    var videoGrid = document.getElementById('video-grid');
-    if (videoGrid && videos.length) {
-      videoGrid.innerHTML = videos.map(function (v) {
-        var latestTag = v.isLatest ? '<span class="tag-latest">最新</span>' : '';
-        var companion = v.articleUrl
-          ? '<a class="video-article-link" href="' + esc(v.articleUrl) + '" rel="noopener">[读配套图文]</a>'
-          : '';
-        return (
-          '<article class="video-item">' +
-            '<span class="video-code">' + esc(v.code) + '</span>' +
-            '<div class="video-body">' +
-              '<h3 class="video-title">' + esc(v.title) + '</h3>' +
-              '<div class="video-meta">' +
-                '<span>' + esc(v.date) + '</span>' +
-                latestTag +
-                companion +
+    var videoCollectionsEl = document.getElementById('video-collections');
+    if (videoCollectionsEl && collections.length) {
+      videoCollectionsEl.innerHTML = collections.map(function (col) {
+        var vids = Array.isArray(col.videos) ? col.videos : [];
+        var color = col.color || '#1d4fb8';
+        var subHtml = col.subtitle ? '<p class="video-collection-sub">' + esc(col.subtitle) + '</p>' : '';
+        var cardsHtml = vids.map(function (v) {
+          var latestTag = v.isLatest ? '<span class="tag-latest">最新</span>' : '';
+          var companion = v.articleUrl
+            ? '<a class="video-article-link" href="' + esc(v.articleUrl) + '" rel="noopener">[读配套图文]</a>'
+            : '';
+          return (
+            '<article class="video-item">' +
+              '<span class="video-code" style="background:' + esc(color) + '">' + esc(v.code) + '</span>' +
+              '<div class="video-body">' +
+                '<h4 class="video-title">' + esc(v.title) + '</h4>' +
+                '<div class="video-meta">' +
+                  '<span>' + esc(v.date) + '</span>' +
+                  latestTag +
+                  companion +
+                '</div>' +
               '</div>' +
+            '</article>'
+          );
+        }).join('');
+        return (
+          '<div class="video-collection" id="collection-' + esc(col.id) + '">' +
+            '<div class="video-collection-head">' +
+              '<span class="video-collection-dot" style="background:' + esc(color) + '" aria-hidden="true"></span>' +
+              '<h3 class="video-collection-title">合集「' + esc(col.name) + '」</h3>' +
+              '<span class="video-collection-count">已发 ' + vids.length + ' 集</span>' +
             '</div>' +
-          '</article>'
+            subHtml +
+            '<div class="video-grid">' + cardsHtml + '</div>' +
+          '</div>'
         );
       }).join('');
     }
