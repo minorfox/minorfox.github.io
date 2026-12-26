@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "title": "元来如此｜AI 概念阅读与两分钟科普",
   "course": "西南财经大学《人工智能与现代科技》（CST122）",
   "subtitle": "服务西南财经大学《人工智能与现代科技》（CST122）课程，从生活、校园与财经场景切入，打破直觉误区、讲透 AI 核心机制。",
@@ -72,7 +72,13 @@
       "no": "09",
       "date": "2026-12-18",
       "title": "什么是提示词？为什么换个问法，回答就变了？",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483875&idx=1&sn=a211e4e710295312637e5b3bd8c6a041&chksm=fdab1b79009444bfbfebaf142bb6c86756d8bcd2dbd033b3e74f99b1fa04a7bab1d9cd55b5f3#rd",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483875&idx=1&sn=a211e4e710295312637e5b3bd8c6a041&chksm=fdab1b79009444bfbfebaf142bb6c86756d8bcd2dbd033b3e74f99b1fa04a7bab1d9cd55b5f3#rd"
+    },
+    {
+      "no": "10",
+      "date": "2026-12-26",
+      "title": "少样本提示与上下文学习：为什么给两道例题，AI就摸清了套路？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483885&idx=1&sn=36ae9bc3dac6a055fb6764ef46752f07&chksm=fd612e56d4d120b14826addda2c2b948c8fdcda7f9983ba16411668c774d1a36593fd08f9a15#rd",
       "isLatest": true
     }
   ],
@@ -139,7 +145,8 @@
         {
           "code": "E07",
           "date": "2026-10-01",
-          "title": "什么是少样本示例与上下文学习？"
+          "title": "什么是少样本示例与上下文学习？",
+          "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU2OTc4NzQ5Ng==&mid=2247483885&idx=1&sn=36ae9bc3dac6a055fb6764ef46752f07&chksm=fd612e56d4d120b14826addda2c2b948c8fdcda7f9983ba16411668c774d1a36593fd08f9a15#rd"
         },
         {
           "code": "E08",
